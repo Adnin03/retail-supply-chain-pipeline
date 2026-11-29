@@ -41,17 +41,29 @@ By implementing an automated Python ETL processor with canonical schema normaliz
 * **Surabaya Regional Depot** follows closely at **27.2%**, with **Bandung** (**22.8%**) and **Medan** (**18.5%**) fulfilling mid-tier volume.
 * **Operational Action**: Supply chain allocation and central distribution center (DC) safety stock should follow a 3:3:2:2 regional tiering ratio to optimize buffer inventory.
 
+<p align="center">
+  <img src="assets/01_revenue_by_branch.png" alt="Revenue by Branch Analysis" width="85%">
+</p>
+
 ### 2. Operational Rush Hours & Cashier Shift Optimization
 * Hourly customer density analysis pinpoints two distinct daily peaks:
   * **Midday Surge (12:00 – 13:00 WIB)**: 1,060+ transactions (lunchtime convenience shopping).
   * **Evening Rush (17:00 – 19:00 WIB)**: Over **3,937 transactions** concentrated in a 3-hour window, with absolute peak volume at **18:00 WIB (1,496 transactions)**.
 * **Operational Action**: Store managers must stagger part-time cashier shifts to overlap specifically from 16:30 to 19:30 WIB to eliminate checkout bottleneck queues.
 
+<p align="center">
+  <img src="assets/03_hourly_traffic.png" alt="Hourly Store Footfall Traffic Analysis" width="85%">
+</p>
+
 ### 3. The Category Margin Paradox (Traffic Drivers vs Profit Engines)
 * Category profitability reveals sharp strategic divergence:
   * **Dairy & Frozen** (Rp 179.3M, 28.5% margin) and **Fresh & Produce** (Rp 167.4M, 32.6% margin) generate the largest gross profit volume.
   * **Staples & Cooking** delivers the lowest gross margin (**22.8%**), operating as an essential price-sensitive "traffic generator".
 * **Operational Action**: Protect retail basket margins by strategically co-locating high-margin impulse items (Snacks & Beverages at 34% margin) adjacent to essential staples aisles.
+
+<p align="center">
+  <img src="assets/02_margin_by_category.png" alt="Category Margin Contribution Analysis" width="85%">
+</p>
 
 ### 4. Price Elasticity vs Margin Matrix
 * The Product Portfolio Scatter Matrix uncovers an inverse correlation between retail price points and gross margin percentages.
