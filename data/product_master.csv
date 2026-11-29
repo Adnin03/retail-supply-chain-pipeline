@@ -1,0 +1,28 @@
+product_id,product_name,category,unit_cost_idr,base_retail_price_idr,lead_time_days,target_min_stock
+SKU-FRE-001,Apel Fuji Import 1kg,Fresh & Produce,28000,42000,3,150
+SKU-FRE-002,Pisang Cavendish Sunpride 1kg,Fresh & Produce,16000,24500,2,200
+SKU-FRE-003,Jeruk Medan Manis 1kg,Fresh & Produce,22000,34000,3,180
+SKU-FRE-004,Tomat Cherry Organik 250g,Fresh & Produce,11000,18500,2,120
+SKU-FRE-005,Wortel Brastagi 1kg,Fresh & Produce,14000,21000,3,160
+SKU-FRE-006,Telur Ayam Omega 1 Pack (10 butir),Fresh & Produce,24000,32500,2,250
+SKU-DAI-001,Susu UHT Full Cream 1 Liter,Dairy & Frozen,15500,21500,4,300
+SKU-DAI-002,Keju Cheddar Olahan 165g,Dairy & Frozen,17000,25000,5,150
+SKU-DAI-003,Greek Yogurt Plain 400g,Dairy & Frozen,31000,45000,4,100
+SKU-DAI-004,Nugget Ayam Crispy 500g,Dairy & Frozen,33000,46500,5,220
+SKU-DAI-005,Sosis Sapi Frankfurter 300g,Dairy & Frozen,29000,41000,5,180
+SKU-STA-001,Beras Pandan Wangi Premium 5kg,Staples & Cooking,68000,86000,4,400
+SKU-STA-002,Minyak Goreng Sawit Pouch 2 Liter,Staples & Cooking,28500,36500,3,500
+SKU-STA-003,Gula Pasir Kristal Putih 1kg,Staples & Cooking,13500,17500,3,350
+SKU-STA-004,Garam Dapur Beryodium 250g,Staples & Cooking,3000,5000,7,200
+SKU-STA-005,Tepung Terigu Serbaguna 1kg,Staples & Cooking,9500,13500,4,250
+SKU-STA-006,Kecap Manis Botol 550ml,Staples & Cooking,18000,24500,5,200
+SKU-BEV-001,Kopi Bubuk Arabika Nusantara 200g,Beverages & Snacks,34000,49000,6,150
+SKU-BEV-002,Teh Celup Melati Kotak (25 sachet),Beverages & Snacks,6500,10500,5,250
+SKU-BEV-003,Keripik Kentang Keju Panggang 68g,Beverages & Snacks,8500,13000,4,300
+SKU-BEV-004,Biskuit Cokelat Sandwich 120g,Beverages & Snacks,6000,9500,4,280
+SKU-BEV-005,Air Mineral Botol 600ml,Beverages & Snacks,2200,4000,2,600
+SKU-HOM-001,Sabun Mandi Cair Refill 450ml,Personal & Home Care,18000,26500,5,250
+SKU-HOM-002,Sampo Anti-Ketombe 340ml,Personal & Home Care,29000,41000,5,180
+SKU-HOM-003,Pasta Gigi Total Protection 190g,Personal & Home Care,12500,18500,5,220
+SKU-HOM-004,Deterjen Cair Konsentrat 800ml,Personal & Home Care,17500,25500,4,280
+SKU-HOM-005,Cairan Pencuci Piring Jeruk Nipis 750ml,Personal & Home Care,11000,16500,4,320

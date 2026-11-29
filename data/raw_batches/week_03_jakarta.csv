@@ -1,0 +1,981 @@
+Transaction_ID,Transaction_Date,Branch_Name,Product_SKU,Qty_Sold,Unit_Price_IDR,Payment_Method
+TX-JAK-W03-00001,2024-10-20 18:28:38,Jakarta - Central Megastore,SKU-FRE-001,1,42000,Debit Card
+TX-JAK-W03-00002,2024-10-15 17:43:40,Jakarta - Central Megastore,SKU-DAI-002,1,25000,Cash
+TX-JAK-W03-00003,2024-10-18 10:42:36,Jakarta - Central Megastore,SKU-BEV-002,2,10500,QRIS / E-Wallet
+TX-JAK-W03-00004,2024-10-18 15:45:26,Jakarta - Central Megastore,SKU-FRE-003,2,34000,Credit Card
+TX-JAK-W03-00005,2024-10-18 11:54:57,Jakarta - Central Megastore,SKU-HOM-003,4,18500,QRIS / E-Wallet
+TX-JAK-W03-00006,2024-10-16 13:14:23,Jakarta - Central Megastore,SKU-BEV-005,1,4000,Debit Card
+TX-JAK-W03-00007,2024-10-21 21:03:13,Jakarta - Central Megastore,SKU-HOM-005,1,16500,QRIS / E-Wallet
+TX-JAK-W03-00008,2024-10-21 20:23:45,Jakarta - Central Megastore,SKU-FRE-003,1,34000,Credit Card
+TX-JAK-W03-00009,2024-10-20 18:24:31,Jakarta - Central Megastore,SKU-HOM-003,1,18500,Credit Card
+TX-JAK-W03-00010,2024-10-19 18:47:03,Jakarta - Central Megastore,SKU-STA-004,2,5000,Credit Card
+TX-JAK-W03-00011,2024-10-20 17:51:29,Jakarta - Central Megastore,SKU-FRE-006,3,32500,Credit Card
+TX-JAK-W03-00012,2024-10-20 18:04:11,Jakarta - Central Megastore,SKU-DAI-005,2,41000,Credit Card
+TX-JAK-W03-00013,2024-10-20 19:13:42,Jakarta - Central Megastore,SKU-STA-005,1,12825,QRIS / E-Wallet
+TX-JAK-W03-00014,2024-10-19 15:55:58,Jakarta - Central Megastore,SKU-STA-004,1,5000,QRIS / E-Wallet
+TX-JAK-W03-00015,2024-10-16 17:48:02,Jakarta - Central Megastore,SKU-BEV-002,2,10500,Credit Card
+TX-JAK-W03-00016,2024-10-17 15:25:13,Jakarta - Central Megastore,SKU-HOM-005,8,16500,QRIS / E-Wallet
+TX-JAK-W03-00017,2024-10-18 11:59:07,Jakarta - Central Megastore,SKU-FRE-002,3,24500,Credit Card
+TX-JAK-W03-00018,2024-10-18 13:28:32,Jakarta - Central Megastore,SKU-BEV-003,1,13000,Cash
+TX-JAK-W03-00019,2024-10-20 19:03:55,Jakarta - Central Megastore,SKU-FRE-002,1,23275,QRIS / E-Wallet
+TX-JAK-W03-00020,2024-10-16 18:23:48,Jakarta - Central Megastore,SKU-DAI-004,3,46500,Debit Card
+TX-JAK-W03-00021,2024-10-20 18:47:40,Jakarta - Central Megastore,SKU-BEV-004,8,9500,Credit Card
+TX-JAK-W03-00022,2024-10-17 20:30:59,Jakarta - Central Megastore,SKU-DAI-005,2,41000,Debit Card
+TX-JAK-W03-00023,2024-10-17 17:34:25,Jakarta - Central Megastore,SKU-STA-006,1,24500,QRIS / E-Wallet
+TX-JAK-W03-00024,2024-10-17 13:37:37,Jakarta - Central Megastore,SKU-STA-004,2,5000,QRIS / E-Wallet
+TX-JAK-W03-00025,2024-10-16 18:58:38,Jakarta - Central Megastore,SKU-STA-001,1,86000,Debit Card
+TX-JAK-W03-00026,2024-10-17 13:35:11,Jakarta - Central Megastore,SKU-FRE-006,8,30875,QRIS / E-Wallet
+TX-JAK-W03-00027,2024-10-20 11:15:13,Jakarta - Central Megastore,SKU-DAI-003,3,45000,QRIS / E-Wallet
+TX-JAK-W03-00028,2024-10-16 15:36:12,Jakarta - Central Megastore,SKU-FRE-003,1,34000,QRIS / E-Wallet
+TX-JAK-W03-00029,2024-10-15 13:48:34,Jakarta - Central Megastore,SKU-FRE-004,3,18500,QRIS / E-Wallet
+TX-JAK-W03-00030,2024-10-18 10:08:47,Jakarta - Central Megastore,SKU-STA-005,2,13500,QRIS / E-Wallet
+TX-JAK-W03-00031,2024-10-20 17:23:04,Jakarta - Central Megastore,SKU-HOM-005,2,16500,QRIS / E-Wallet
+TX-JAK-W03-00032,2024-10-15 16:42:58,Jakarta - Central Megastore,SKU-DAI-004,1,46500,QRIS / E-Wallet
+TX-JAK-W03-00033,2024-10-16 18:23:56,Jakarta - Central Megastore,SKU-FRE-002,1,24500,Credit Card
+TX-JAK-W03-00034,2024-10-20 09:57:27,Jakarta - Central Megastore,SKU-HOM-005,1,16500,QRIS / E-Wallet
+TX-JAK-W03-00035,2024-10-16 17:55:45,Jakarta - Central Megastore,SKU-HOM-005,1,15675,Credit Card
+TX-JAK-W03-00036,2024-10-17 20:34:54,Jakarta - Central Megastore,SKU-FRE-006,1,32500,QRIS / E-Wallet
+TX-JAK-W03-00037,2024-10-20 19:22:51,Jakarta - Central Megastore,SKU-FRE-005,4,21000,QRIS / E-Wallet
+TX-JAK-W03-00038,2024-10-16 15:42:19,Jakarta - Central Megastore,SKU-HOM-004,3,25500,QRIS / E-Wallet
+TX-JAK-W03-00039,2024-10-20 14:02:29,Jakarta - Central Megastore,SKU-FRE-002,2,24500,QRIS / E-Wallet
+TX-JAK-W03-00040,2024-10-21 08:07:35,Jakarta - Central Megastore,SKU-STA-004,5,5000,QRIS / E-Wallet
+TX-JAK-W03-00041,2024-10-19 09:34:30,Jakarta - Central Megastore,SKU-BEV-005,1,4000,Debit Card
+TX-JAK-W03-00042,2024-10-17 18:47:43,Jakarta - Central Megastore,SKU-DAI-003,1,45000,QRIS / E-Wallet
+TX-JAK-W03-00043,2024-10-19 08:00:35,Jakarta - Central Megastore,SKU-HOM-002,4,41000,Credit Card
+TX-JAK-W03-00044,2024-10-18 16:31:51,Jakarta - Central Megastore,SKU-BEV-002,5,10500,QRIS / E-Wallet
+TX-JAK-W03-00045,2024-10-19 12:34:51,Jakarta - Central Megastore,SKU-STA-002,3,36500,QRIS / E-Wallet
+TX-JAK-W03-00046,2024-10-16 19:50:40,Jakarta - Central Megastore,SKU-STA-002,1,36500,QRIS / E-Wallet
+TX-JAK-W03-00047,2024-10-16 12:52:28,Jakarta - Central Megastore,SKU-HOM-003,1,18500,QRIS / E-Wallet
+TX-JAK-W03-00048,2024-10-16 12:30:36,Jakarta - Central Megastore,SKU-FRE-005,4,21000,Credit Card
+TX-JAK-W03-00049,2024-10-20 16:57:10,Jakarta - Central Megastore,SKU-DAI-002,2,25000,QRIS / E-Wallet
+TX-JAK-W03-00050,2024-10-15 12:31:18,Jakarta - Central Megastore,SKU-STA-005,1,13500,Credit Card
+TX-JAK-W03-00051,2024-10-17 21:03:20,Jakarta - Central Megastore,SKU-FRE-003,5,34000,QRIS / E-Wallet
+TX-JAK-W03-00052,2024-10-17 20:00:16,Jakarta - Central Megastore,SKU-DAI-005,1,41000,QRIS / E-Wallet
+TX-JAK-W03-00053,2024-10-18 19:41:36,Jakarta - Central Megastore,SKU-DAI-002,1,25000,QRIS / E-Wallet
+TX-JAK-W03-00054,2024-10-19 16:15:26,Jakarta - Central Megastore,SKU-HOM-004,1,25500,Credit Card
+TX-JAK-W03-00055,2024-10-17 17:38:35,Jakarta - Central Megastore,SKU-STA-004,1,5000,Credit Card
+TX-JAK-W03-00056,2024-10-20 12:27:23,Jakarta - Central Megastore,SKU-FRE-003,1,34000,Credit Card
+TX-JAK-W03-00057,2024-10-17 17:51:19,Jakarta - Central Megastore,SKU-STA-005,2,13500,Credit Card
+TX-JAK-W03-00058,2024-10-20 19:28:07,Jakarta - Central Megastore,SKU-DAI-002,1,25000,Credit Card
+TX-JAK-W03-00059,2024-10-17 20:16:50,Jakarta - Central Megastore,SKU-FRE-003,2,32300,QRIS / E-Wallet
+TX-JAK-W03-00060,2024-10-18 13:36:20,Jakarta - Central Megastore,SKU-STA-004,1,5000,Credit Card
+TX-JAK-W03-00061,2024-10-18 13:28:40,Jakarta - Central Megastore,SKU-FRE-002,1,24500,Credit Card
+TX-JAK-W03-00062,2024-10-19 16:23:24,Jakarta - Central Megastore,SKU-BEV-004,4,9500,Debit Card
+TX-JAK-W03-00063,2024-10-19 10:35:48,Jakarta - Central Megastore,SKU-BEV-001,2,49000,QRIS / E-Wallet
+TX-JAK-W03-00064,2024-10-18 17:42:34,Jakarta - Central Megastore,SKU-STA-001,3,86000,Credit Card
+TX-JAK-W03-00065,2024-10-21 17:40:49,Jakarta - Central Megastore,SKU-DAI-005,1,41000,Credit Card
+TX-JAK-W03-00066,2024-10-17 13:47:07,Jakarta - Central Megastore,SKU-DAI-004,1,46500,Credit Card
+TX-JAK-W03-00067,2024-10-17 09:46:36,Jakarta - Central Megastore,SKU-DAI-002,1,25000,QRIS / E-Wallet
+TX-JAK-W03-00068,2024-10-16 13:08:55,Jakarta - Central Megastore,SKU-BEV-001,2,49000,QRIS / E-Wallet
+TX-JAK-W03-00069,2024-10-16 12:14:15,Jakarta - Central Megastore,SKU-BEV-003,5,12350,Credit Card
+TX-JAK-W03-00070,2024-10-21 15:15:12,Jakarta - Central Megastore,SKU-FRE-003,1,34000,Debit Card
+TX-JAK-W03-00071,2024-10-17 17:30:20,Jakarta - Central Megastore,SKU-BEV-001,5,49000,Credit Card
+TX-JAK-W03-00072,2024-10-15 17:51:10,Jakarta - Central Megastore,SKU-STA-002,2,36500,QRIS / E-Wallet
+TX-JAK-W03-00073,2024-10-18 20:33:31,Jakarta - Central Megastore,SKU-FRE-006,2,32500,QRIS / E-Wallet
+TX-JAK-W03-00074,2024-10-18 16:55:35,Jakarta - Central Megastore,SKU-DAI-001,1,21500,Credit Card
+TX-JAK-W03-00075,2024-10-16 16:27:15,Jakarta - Central Megastore,SKU-FRE-006,1,30875,Credit Card
+TX-JAK-W03-00076,2024-10-19 18:32:46,Jakarta - Central Megastore,SKU-HOM-002,1,41000,QRIS / E-Wallet
+TX-JAK-W03-00077,2024-10-15 17:42:36,Jakarta - Central Megastore,SKU-HOM-004,8,25500,QRIS / E-Wallet
+TX-JAK-W03-00078,2024-10-17 21:50:56,Jakarta - Central Megastore,SKU-BEV-004,3,9500,QRIS / E-Wallet
+TX-JAK-W03-00079,2024-10-17 18:28:45,Jakarta - Central Megastore,SKU-HOM-005,1,16500,Debit Card
+TX-JAK-W03-00080,2024-10-20 21:49:47,Jakarta - Central Megastore,SKU-STA-005,1,13500,Debit Card
+TX-JAK-W03-00081,2024-10-19 12:11:44,Jakarta - Central Megastore,SKU-STA-003,5,17500,QRIS / E-Wallet
+TX-JAK-W03-00082,2024-10-19 12:18:24,Jakarta - Central Megastore,SKU-FRE-003,1,34000,QRIS / E-Wallet
+TX-JAK-W03-00083,2024-10-15 18:27:31,Jakarta - Central Megastore,SKU-FRE-006,1,32500,QRIS / E-Wallet
+TX-JAK-W03-00084,2024-10-19 17:49:46,Jakarta - Central Megastore,SKU-FRE-002,5,24500,QRIS / E-Wallet
+TX-JAK-W03-00085,2024-10-20 14:05:45,Jakarta - Central Megastore,SKU-FRE-006,4,32500,Debit Card
+TX-JAK-W03-00086,2024-10-18 18:32:42,Jakarta - Central Megastore,SKU-STA-003,2,17500,QRIS / E-Wallet
+TX-JAK-W03-00087,2024-10-17 18:44:35,Jakarta - Central Megastore,SKU-STA-006,3,24500,Credit Card
+TX-JAK-W03-00088,2024-10-17 17:30:09,Jakarta - Central Megastore,SKU-HOM-005,1,16500,Credit Card
+TX-JAK-W03-00089,2024-10-17 09:29:47,Jakarta - Central Megastore,SKU-FRE-004,2,18500,QRIS / E-Wallet
+TX-JAK-W03-00090,2024-10-16 19:26:38,Jakarta - Central Megastore,SKU-STA-005,1,13500,Credit Card
+TX-JAK-W03-00091,2024-10-19 11:24:35,Jakarta - Central Megastore,SKU-BEV-005,1,4000,QRIS / E-Wallet
+TX-JAK-W03-00092,2024-10-16 16:33:59,Jakarta - Central Megastore,SKU-DAI-002,1,25000,Debit Card
+TX-JAK-W03-00093,2024-10-19 18:07:18,Jakarta - Central Megastore,SKU-STA-004,8,5000,QRIS / E-Wallet
+TX-JAK-W03-00094,2024-10-15 12:06:30,Jakarta - Central Megastore,SKU-STA-005,1,13500,QRIS / E-Wallet
+TX-JAK-W03-00095,2024-10-16 17:53:33,Jakarta - Central Megastore,SKU-STA-004,1,5000,QRIS / E-Wallet
+TX-JAK-W03-00096,2024-10-17 18:32:13,Jakarta - Central Megastore,SKU-STA-005,8,13500,Debit Card
+TX-JAK-W03-00097,2024-10-19 20:27:28,Jakarta - Central Megastore,SKU-BEV-003,1,13000,QRIS / E-Wallet
+TX-JAK-W03-00098,2024-10-20 15:59:25,Jakarta - Central Megastore,SKU-BEV-002,1,10500,Debit Card
+TX-JAK-W03-00099,2024-10-19 14:50:15,Jakarta - Central Megastore,SKU-HOM-003,2,18500,QRIS / E-Wallet
+TX-JAK-W03-00100,2024-10-15 19:20:47,Jakarta - Central Megastore,SKU-BEV-001,3,49000,QRIS / E-Wallet
+TX-JAK-W03-00101,2024-10-20 11:00:18,Jakarta - Central Megastore,SKU-STA-002,1,36500,Debit Card
+TX-JAK-W03-00102,2024-10-20 17:39:47,Jakarta - Central Megastore,SKU-FRE-004,2,18500,Credit Card
+TX-JAK-W03-00103,2024-10-17 19:33:28,Jakarta - Central Megastore,SKU-HOM-004,1,25500,Credit Card
+TX-JAK-W03-00104,2024-10-21 14:30:40,Jakarta - Central Megastore,SKU-BEV-003,1,13000,QRIS / E-Wallet
+TX-JAK-W03-00105,2024-10-15 08:18:05,Jakarta - Central Megastore,SKU-DAI-003,1,45000,Credit Card
+TX-JAK-W03-00106,2024-10-21 13:15:07,Jakarta - Central Megastore,SKU-STA-002,1,36500,Credit Card
+TX-JAK-W03-00107,2024-10-18 18:52:07,Jakarta - Central Megastore,SKU-STA-005,1,13500,Credit Card
+TX-JAK-W03-00108,2024-10-18 10:41:18,Jakarta - Central Megastore,SKU-STA-001,1,86000,Credit Card
+TX-JAK-W03-00109,2024-10-17 09:02:55,Jakarta - Central Megastore,SKU-BEV-005,3,4000,QRIS / E-Wallet
+TX-JAK-W03-00110,2024-10-20 17:08:08,Jakarta - Central Megastore,SKU-DAI-004,2,46500,Debit Card
+TX-JAK-W03-00111,2024-10-19 17:02:59,Jakarta - Central Megastore,SKU-STA-003,2,17500,Credit Card
+TX-JAK-W03-00112,2024-10-19 13:27:41,Jakarta - Central Megastore,SKU-BEV-001,1,49000,Debit Card
+TX-JAK-W03-00113,2024-10-21 16:02:58,Jakarta - Central Megastore,SKU-STA-003,2,17500,QRIS / E-Wallet
+TX-JAK-W03-00114,2024-10-19 12:18:31,Jakarta - Central Megastore,SKU-STA-004,1,5000,QRIS / E-Wallet
+TX-JAK-W03-00115,2024-10-21 16:47:06,Jakarta - Central Megastore,SKU-STA-003,1,17500,QRIS / E-Wallet
+TX-JAK-W03-00116,2024-10-17 10:48:49,Jakarta - Central Megastore,SKU-DAI-005,1,41000,QRIS / E-Wallet
+TX-JAK-W03-00117,2024-10-17 18:55:50,Jakarta - Central Megastore,SKU-HOM-005,2,16500,QRIS / E-Wallet
+TX-JAK-W03-00118,2024-10-20 13:38:02,Jakarta - Central Megastore,SKU-BEV-005,3,4000,QRIS / E-Wallet
+TX-JAK-W03-00119,2024-10-16 17:45:35,Jakarta - Central Megastore,SKU-STA-003,1,17500,Debit Card
+TX-JAK-W03-00120,2024-10-20 17:48:34,Jakarta - Central Megastore,SKU-BEV-004,3,9500,Credit Card
+TX-JAK-W03-00121,2024-10-21 14:19:00,Jakarta - Central Megastore,SKU-BEV-004,2,9500,Credit Card
+TX-JAK-W03-00122,2024-10-15 17:32:28,Jakarta - Central Megastore,SKU-FRE-005,1,21000,QRIS / E-Wallet
+TX-JAK-W03-00123,2024-10-19 16:07:56,Jakarta - Central Megastore,SKU-DAI-003,1,45000,Credit Card
+TX-JAK-W03-00124,2024-10-19 11:57:01,Jakarta - Central Megastore,SKU-FRE-002,1,24500,QRIS / E-Wallet
+TX-JAK-W03-00125,2024-10-19 11:11:35,Jakarta - Central Megastore,SKU-HOM-001,1,26500,QRIS / E-Wallet
+TX-JAK-W03-00126,2024-10-17 13:26:24,Jakarta - Central Megastore,SKU-STA-002,8,36500,QRIS / E-Wallet
+TX-JAK-W03-00127,2024-10-16 19:14:26,Jakarta - Central Megastore,SKU-BEV-004,1,9500,Credit Card
+TX-JAK-W03-00128,2024-10-18 15:49:55,Jakarta - Central Megastore,SKU-HOM-004,1,25500,Debit Card
+TX-JAK-W03-00129,2024-10-17 20:50:47,Jakarta - Central Megastore,SKU-STA-004,2,4750,Credit Card
+TX-JAK-W03-00130,2024-10-17 09:03:40,Jakarta - Central Megastore,SKU-STA-005,2,13500,Credit Card
+TX-JAK-W03-00131,2024-10-15 16:14:41,Jakarta - Central Megastore,SKU-STA-003,1,17500,Credit Card
+TX-JAK-W03-00132,2024-10-15 20:02:57,Jakarta - Central Megastore,SKU-BEV-005,1,4000,Debit Card
+TX-JAK-W03-00133,2024-10-15 13:58:49,Jakarta - Central Megastore,SKU-FRE-003,1,34000,QRIS / E-Wallet
+TX-JAK-W03-00134,2024-10-15 19:16:49,Jakarta - Central Megastore,SKU-STA-004,1,5000,QRIS / E-Wallet
+TX-JAK-W03-00135,2024-10-17 18:32:47,Jakarta - Central Megastore,SKU-HOM-001,2,26500,Credit Card
+TX-JAK-W03-00136,2024-10-20 17:46:23,Jakarta - Central Megastore,SKU-BEV-001,1,49000,Debit Card
+TX-JAK-W03-00137,2024-10-21 19:53:14,Jakarta - Central Megastore,SKU-FRE-006,5,32500,Credit Card
+TX-JAK-W03-00138,2024-10-17 17:31:53,Jakarta - Central Megastore,SKU-HOM-005,1,16500,QRIS / E-Wallet
+TX-JAK-W03-00139,2024-10-19 19:28:15,Jakarta - Central Megastore,SKU-DAI-004,2,44175,Credit Card
+TX-JAK-W03-00140,2024-10-17 19:52:30,Jakarta - Central Megastore,SKU-DAI-003,2,45000,Debit Card
+TX-JAK-W03-00141,2024-10-17 18:07:19,Jakarta - Central Megastore,SKU-DAI-001,1,21500,Debit Card
+TX-JAK-W03-00142,2024-10-15 19:27:44,Jakarta - Central Megastore,SKU-DAI-001,1,21500,QRIS / E-Wallet
+TX-JAK-W03-00143,2024-10-17 14:24:05,Jakarta - Central Megastore,SKU-HOM-002,2,41000,Debit Card
+TX-JAK-W03-00144,2024-10-20 11:05:13,Jakarta - Central Megastore,SKU-STA-002,2,34675,Debit Card
+TX-JAK-W03-00145,2024-10-17 14:53:00,Jakarta - Central Megastore,SKU-DAI-001,2,21500,Debit Card
+TX-JAK-W03-00146,2024-10-21 20:23:49,Jakarta - Central Megastore,SKU-STA-006,1,24500,QRIS / E-Wallet
+TX-JAK-W03-00147,2024-10-18 19:32:40,Jakarta - Central Megastore,SKU-STA-002,1,34675,Credit Card
+TX-JAK-W03-00148,2024-10-19 20:44:00,Jakarta - Central Megastore,SKU-HOM-002,1,41000,QRIS / E-Wallet
+TX-JAK-W03-00149,2024-10-16 12:02:44,Jakarta - Central Megastore,SKU-BEV-001,2,49000,QRIS / E-Wallet
+TX-JAK-W03-00150,2024-10-19 20:46:50,Jakarta - Central Megastore,SKU-FRE-004,1,18500,QRIS / E-Wallet
+TX-JAK-W03-00151,2024-10-16 13:56:26,Jakarta - Central Megastore,SKU-DAI-003,1,45000,Credit Card
+TX-JAK-W03-00152,2024-10-18 13:56:39,Jakarta - Central Megastore,SKU-BEV-001,1,49000,Credit Card
+TX-JAK-W03-00153,2024-10-15 17:54:18,Jakarta - Central Megastore,SKU-HOM-005,3,16500,QRIS / E-Wallet
+TX-JAK-W03-00154,2024-10-20 16:18:37,Jakarta - Central Megastore,SKU-FRE-003,2,30600,QRIS / E-Wallet
+TX-JAK-W03-00155,2024-10-19 17:50:04,Jakarta - Central Megastore,SKU-STA-006,1,24500,Credit Card
+TX-JAK-W03-00156,2024-10-18 12:55:53,Jakarta - Central Megastore,SKU-STA-002,2,36500,QRIS / E-Wallet
+TX-JAK-W03-00157,2024-10-17 18:38:56,Jakarta - Central Megastore,SKU-STA-005,1,13500,QRIS / E-Wallet
+TX-JAK-W03-00158,2024-10-20 15:28:41,Jakarta - Central Megastore,SKU-STA-005,2,13500,QRIS / E-Wallet
+TX-JAK-W03-00159,2024-10-15 15:57:45,Jakarta - Central Megastore,SKU-FRE-006,2,32500,QRIS / E-Wallet
+TX-JAK-W03-00160,2024-10-18 17:21:15,Jakarta - Central Megastore,SKU-DAI-003,1,42750,Credit Card
+TX-JAK-W03-00161,2024-10-19 12:12:06,Jakarta - Central Megastore,SKU-HOM-005,2,16500,Credit Card
+TX-JAK-W03-00162,2024-10-20 11:01:06,Jakarta - Central Megastore,SKU-HOM-004,1,25500,Debit Card
+TX-JAK-W03-00163,2024-10-16 13:08:34,Jakarta - Central Megastore,SKU-STA-004,1,5000,Credit Card
+TX-JAK-W03-00164,2024-10-19 17:44:47,Jakarta - Central Megastore,SKU-BEV-004,4,9500,QRIS / E-Wallet
+TX-JAK-W03-00165,2024-10-16 10:22:17,Jakarta - Central Megastore,SKU-BEV-003,3,13000,QRIS / E-Wallet
+TX-JAK-W03-00166,2024-10-18 17:06:23,Jakarta - Central Megastore,SKU-FRE-004,1,18500,QRIS / E-Wallet
+TX-JAK-W03-00167,2024-10-17 17:05:01,Jakarta - Central Megastore,SKU-HOM-001,2,26500,QRIS / E-Wallet
+TX-JAK-W03-00168,2024-10-18 19:15:45,Jakarta - Central Megastore,SKU-FRE-005,1,21000,QRIS / E-Wallet
+TX-JAK-W03-00169,2024-10-16 15:41:11,Jakarta - Central Megastore,SKU-DAI-001,3,21500,Cash
+TX-JAK-W03-00170,2024-10-19 18:08:09,Jakarta - Central Megastore,SKU-STA-002,5,34675,QRIS / E-Wallet
+TX-JAK-W03-00171,2024-10-21 17:44:09,Jakarta - Central Megastore,SKU-HOM-002,3,41000,Cash
+TX-JAK-W03-00172,2024-10-15 20:49:15,Jakarta - Central Megastore,SKU-FRE-004,1,17575,QRIS / E-Wallet
+TX-JAK-W03-00173,2024-10-15 17:02:04,Jakarta - Central Megastore,SKU-FRE-005,1,21000,Credit Card
+TX-JAK-W03-00174,2024-10-19 16:41:01,Jakarta - Central Megastore,SKU-FRE-005,1,21000,Debit Card
+TX-JAK-W03-00175,2024-10-15 09:39:30,Jakarta - Central Megastore,SKU-HOM-001,2,26500,Cash
+TX-JAK-W03-00176,2024-10-19 15:59:23,Jakarta - Central Megastore,SKU-STA-006,1,24500,QRIS / E-Wallet
+TX-JAK-W03-00177,2024-10-15 18:35:59,Jakarta - Central Megastore,SKU-BEV-003,3,12350,QRIS / E-Wallet
+TX-JAK-W03-00178,2024-10-15 16:14:30,Jakarta - Central Megastore,SKU-HOM-004,8,25500,Credit Card
+TX-JAK-W03-00179,2024-10-18 10:17:48,Jakarta - Central Megastore,SKU-HOM-005,1,16500,Credit Card
+TX-JAK-W03-00180,2024-10-19 19:09:01,Jakarta - Central Megastore,SKU-STA-005,4,13500,Credit Card
+TX-JAK-W03-00181,2024-10-20 15:25:50,Jakarta - Central Megastore,SKU-FRE-006,1,32500,QRIS / E-Wallet
+TX-JAK-W03-00182,2024-10-20 20:31:18,Jakarta - Central Megastore,SKU-FRE-004,2,18500,Credit Card
+TX-JAK-W03-00183,2024-10-19 17:34:53,Jakarta - Central Megastore,SKU-HOM-004,2,25500,QRIS / E-Wallet
+TX-JAK-W03-00184,2024-10-18 12:07:56,Jakarta - Central Megastore,SKU-BEV-004,1,9500,Credit Card
+TX-JAK-W03-00185,2024-10-21 12:08:36,Jakarta - Central Megastore,SKU-STA-003,1,17500,Cash
+TX-JAK-W03-00186,2024-10-17 13:07:18,Jakarta - Central Megastore,SKU-BEV-004,2,9500,QRIS / E-Wallet
+TX-JAK-W03-00187,2024-10-20 20:57:18,Jakarta - Central Megastore,SKU-HOM-005,1,16500,QRIS / E-Wallet
+TX-JAK-W03-00188,2024-10-20 10:34:25,Jakarta - Central Megastore,SKU-FRE-001,3,42000,QRIS / E-Wallet
+TX-JAK-W03-00189,2024-10-19 10:30:52,Jakarta - Central Megastore,SKU-HOM-004,2,25500,QRIS / E-Wallet
+TX-JAK-W03-00190,2024-10-17 18:13:25,Jakarta - Central Megastore,SKU-HOM-004,1,25500,Credit Card
+TX-JAK-W03-00191,2024-10-18 19:23:40,Jakarta - Central Megastore,SKU-DAI-003,2,45000,QRIS / E-Wallet
+TX-JAK-W03-00192,2024-10-17 17:34:31,Jakarta - Central Megastore,SKU-HOM-002,1,41000,Credit Card
+TX-JAK-W03-00193,2024-10-20 16:02:39,Jakarta - Central Megastore,SKU-STA-004,2,5000,QRIS / E-Wallet
+TX-JAK-W03-00194,2024-10-21 11:40:56,Jakarta - Central Megastore,SKU-BEV-003,1,13000,QRIS / E-Wallet
+TX-JAK-W03-00195,2024-10-19 18:00:18,Jakarta - Central Megastore,SKU-BEV-004,1,9500,Debit Card
+TX-JAK-W03-00196,2024-10-17 18:37:26,Jakarta - Central Megastore,SKU-BEV-004,1,9500,QRIS / E-Wallet
+TX-JAK-W03-00197,2024-10-18 09:56:39,Jakarta - Central Megastore,SKU-STA-003,2,15750,Debit Card
+TX-JAK-W03-00198,2024-10-17 12:54:59,Jakarta - Central Megastore,SKU-DAI-002,1,22500,Debit Card
+TX-JAK-W03-00199,2024-10-18 10:36:13,Jakarta - Central Megastore,SKU-BEV-005,1,4000,QRIS / E-Wallet
+TX-JAK-W03-00200,2024-10-21 15:53:59,Jakarta - Central Megastore,SKU-HOM-003,1,18500,QRIS / E-Wallet
+TX-JAK-W03-00201,2024-10-15 19:09:12,Jakarta - Central Megastore,SKU-STA-005,1,13500,QRIS / E-Wallet
+TX-JAK-W03-00202,2024-10-18 11:50:37,Jakarta - Central Megastore,SKU-STA-002,1,36500,Credit Card
+TX-JAK-W03-00203,2024-10-15 14:07:38,Jakarta - Central Megastore,SKU-HOM-002,2,41000,QRIS / E-Wallet
+TX-JAK-W03-00204,2024-10-15 17:45:00,Jakarta - Central Megastore,SKU-STA-006,1,24500,Debit Card
+TX-JAK-W03-00205,2024-10-18 18:51:51,Jakarta - Central Megastore,SKU-BEV-003,1,13000,Debit Card
+TX-JAK-W03-00206,2024-10-16 14:23:05,Jakarta - Central Megastore,SKU-FRE-006,1,32500,QRIS / E-Wallet
+TX-JAK-W03-00207,2024-10-17 11:41:01,Jakarta - Central Megastore,SKU-STA-004,1,5000,Debit Card
+TX-JAK-W03-00208,2024-10-19 19:24:30,Jakarta - Central Megastore,SKU-STA-002,8,36500,QRIS / E-Wallet
+TX-JAK-W03-00209,2024-10-20 15:10:18,Jakarta - Central Megastore,SKU-BEV-004,2,9025,QRIS / E-Wallet
+TX-JAK-W03-00210,2024-10-18 16:18:05,Jakarta - Central Megastore,SKU-DAI-005,2,41000,QRIS / E-Wallet
+TX-JAK-W03-00211,2024-10-15 16:12:09,Jakarta - Central Megastore,SKU-FRE-004,1,18500,Credit Card
+TX-JAK-W03-00212,2024-10-19 19:31:44,Jakarta - Central Megastore,SKU-STA-001,3,86000,QRIS / E-Wallet
+TX-JAK-W03-00213,2024-10-15 14:29:58,Jakarta - Central Megastore,SKU-DAI-003,2,45000,Debit Card
+TX-JAK-W03-00214,2024-10-19 17:45:07,Jakarta - Central Megastore,SKU-FRE-004,1,18500,Debit Card
+TX-JAK-W03-00215,2024-10-15 16:06:20,Jakarta - Central Megastore,SKU-BEV-004,3,9500,QRIS / E-Wallet
+TX-JAK-W03-00216,2024-10-16 18:07:10,Jakarta - Central Megastore,SKU-STA-002,1,36500,QRIS / E-Wallet
+TX-JAK-W03-00217,2024-10-17 19:26:28,Jakarta - Central Megastore,SKU-HOM-001,1,25175,Debit Card
+TX-JAK-W03-00218,2024-10-18 10:47:30,Jakarta - Central Megastore,SKU-FRE-001,4,42000,QRIS / E-Wallet
+TX-JAK-W03-00219,2024-10-19 19:00:43,Jakarta - Central Megastore,SKU-STA-002,1,36500,QRIS / E-Wallet
+TX-JAK-W03-00220,2024-10-17 18:34:22,Jakarta - Central Megastore,SKU-FRE-006,1,32500,QRIS / E-Wallet
+TX-JAK-W03-00221,2024-10-15 19:41:50,Jakarta - Central Megastore,SKU-HOM-005,1,16500,Debit Card
+TX-JAK-W03-00222,2024-10-15 16:24:06,Jakarta - Central Megastore,SKU-DAI-001,1,21500,QRIS / E-Wallet
+TX-JAK-W03-00223,2024-10-20 11:13:34,Jakarta - Central Megastore,SKU-DAI-003,1,45000,Cash
+TX-JAK-W03-00224,2024-10-20 19:05:29,Jakarta - Central Megastore,SKU-HOM-004,1,24225,Cash
+TX-JAK-W03-00225,2024-10-18 17:22:53,Jakarta - Central Megastore,SKU-HOM-004,1,25500,QRIS / E-Wallet
+TX-JAK-W03-00226,2024-10-15 18:54:41,Jakarta - Central Megastore,SKU-DAI-002,4,23750,QRIS / E-Wallet
+TX-JAK-W03-00227,2024-10-16 18:46:03,Jakarta - Central Megastore,SKU-BEV-002,2,10500,Credit Card
+TX-JAK-W03-00228,2024-10-16 19:04:07,Jakarta - Central Megastore,SKU-DAI-004,1,46500,QRIS / E-Wallet
+TX-JAK-W03-00229,2024-10-20 12:42:45,Jakarta - Central Megastore,SKU-HOM-005,8,16500,QRIS / E-Wallet
+TX-JAK-W03-00230,2024-10-18 14:18:42,Jakarta - Central Megastore,SKU-HOM-001,1,26500,QRIS / E-Wallet
+TX-JAK-W03-00231,2024-10-21 17:08:14,Jakarta - Central Megastore,SKU-HOM-005,5,16500,QRIS / E-Wallet
+TX-JAK-W03-00232,2024-10-17 11:04:50,Jakarta - Central Megastore,SKU-HOM-001,1,25175,QRIS / E-Wallet
+TX-JAK-W03-00233,2024-10-15 12:51:38,Jakarta - Central Megastore,SKU-STA-006,3,24500,Credit Card
+TX-JAK-W03-00234,2024-10-19 11:17:58,Jakarta - Central Megastore,SKU-FRE-003,2,34000,QRIS / E-Wallet
+TX-JAK-W03-00235,2024-10-21 18:18:27,Jakarta - Central Megastore,SKU-DAI-005,1,41000,Debit Card
+TX-JAK-W03-00236,2024-10-15 20:48:55,Jakarta - Central Megastore,SKU-HOM-001,1,26500,QRIS / E-Wallet
+TX-JAK-W03-00237,2024-10-15 18:41:52,Jakarta - Central Megastore,SKU-DAI-003,1,45000,Debit Card
+TX-JAK-W03-00238,2024-10-18 21:59:41,Jakarta - Central Megastore,SKU-FRE-005,1,21000,Credit Card
+TX-JAK-W03-00239,2024-10-20 15:56:50,Jakarta - Central Megastore,SKU-HOM-003,1,18500,Credit Card
+TX-JAK-W03-00240,2024-10-18 17:54:43,Jakarta - Central Megastore,SKU-STA-004,1,5000,QRIS / E-Wallet
+TX-JAK-W03-00241,2024-10-21 18:20:28,Jakarta - Central Megastore,SKU-BEV-003,2,13000,Credit Card
+TX-JAK-W03-00242,2024-10-21 17:00:17,Jakarta - Central Megastore,SKU-STA-002,1,36500,Credit Card
+TX-JAK-W03-00243,2024-10-17 18:31:19,Jakarta - Central Megastore,SKU-DAI-003,3,45000,QRIS / E-Wallet
+TX-JAK-W03-00244,2024-10-16 14:41:53,Jakarta - Central Megastore,SKU-STA-004,2,5000,QRIS / E-Wallet
+TX-JAK-W03-00245,2024-10-21 17:02:06,Jakarta - Central Megastore,SKU-STA-004,2,5000,QRIS / E-Wallet
+TX-JAK-W03-00246,2024-10-21 20:53:15,Jakarta - Central Megastore,SKU-FRE-006,1,32500,Credit Card
+TX-JAK-W03-00247,2024-10-21 19:03:16,Jakarta - Central Megastore,SKU-HOM-001,8,26500,QRIS / E-Wallet
+TX-JAK-W03-00248,2024-10-15 10:47:07,Jakarta - Central Megastore,SKU-FRE-003,2,34000,Credit Card
+TX-JAK-W03-00249,2024-10-20 16:41:01,Jakarta - Central Megastore,SKU-DAI-003,2,45000,Credit Card
+TX-JAK-W03-00250,2024-10-17 18:42:22,Jakarta - Central Megastore,SKU-FRE-001,1,42000,Debit Card
+TX-JAK-W03-00251,2024-10-16 16:33:17,Jakarta - Central Megastore,SKU-FRE-005,1,21000,QRIS / E-Wallet
+TX-JAK-W03-00252,2024-10-15 15:13:47,Jakarta - Central Megastore,SKU-BEV-005,4,4000,Debit Card
+TX-JAK-W03-00253,2024-10-17 10:40:06,Jakarta - Central Megastore,SKU-DAI-004,1,46500,QRIS / E-Wallet
+TX-JAK-W03-00254,2024-10-21 18:46:59,Jakarta - Central Megastore,SKU-HOM-002,4,41000,Credit Card
+TX-JAK-W03-00255,2024-10-16 18:32:41,Jakarta - Central Megastore,SKU-HOM-002,4,41000,Credit Card
+TX-JAK-W03-00256,2024-10-19 21:47:41,Jakarta - Central Megastore,SKU-FRE-003,1,34000,QRIS / E-Wallet
+TX-JAK-W03-00257,2024-10-21 11:42:52,Jakarta - Central Megastore,SKU-HOM-005,1,15675,QRIS / E-Wallet
+TX-JAK-W03-00258,2024-10-16 19:09:49,Jakarta - Central Megastore,SKU-STA-004,3,5000,QRIS / E-Wallet
+TX-JAK-W03-00259,2024-10-15 12:24:31,Jakarta - Central Megastore,SKU-STA-005,1,13500,Debit Card
+TX-JAK-W03-00260,2024-10-20 19:33:54,Jakarta - Central Megastore,SKU-STA-005,1,13500,QRIS / E-Wallet
+TX-JAK-W03-00261,2024-10-18 12:29:44,Jakarta - Central Megastore,SKU-STA-004,1,4750,QRIS / E-Wallet
+TX-JAK-W03-00262,2024-10-17 19:31:41,Jakarta - Central Megastore,SKU-STA-006,2,24500,QRIS / E-Wallet
+TX-JAK-W03-00263,2024-10-20 16:44:31,Jakarta - Central Megastore,SKU-HOM-002,3,41000,Credit Card
+TX-JAK-W03-00264,2024-10-20 19:46:09,Jakarta - Central Megastore,SKU-HOM-001,1,26500,QRIS / E-Wallet
+TX-JAK-W03-00265,2024-10-19 12:30:16,Jakarta - Central Megastore,SKU-FRE-006,1,32500,Credit Card
+TX-JAK-W03-00266,2024-10-19 18:18:09,Jakarta - Central Megastore,SKU-STA-005,1,12150,Credit Card
+TX-JAK-W03-00267,2024-10-19 11:54:50,Jakarta - Central Megastore,SKU-FRE-005,1,19950,Debit Card
+TX-JAK-W03-00268,2024-10-21 20:55:49,Jakarta - Central Megastore,SKU-FRE-006,2,32500,Debit Card
+TX-JAK-W03-00269,2024-10-20 17:31:38,Jakarta - Central Megastore,SKU-STA-006,3,24500,QRIS / E-Wallet
+TX-JAK-W03-00270,2024-10-17 18:11:31,Jakarta - Central Megastore,SKU-DAI-001,1,21500,Credit Card
+TX-JAK-W03-00271,2024-10-16 17:40:06,Jakarta - Central Megastore,SKU-BEV-004,1,9500,Debit Card
+TX-JAK-W03-00272,2024-10-16 17:05:15,Jakarta - Central Megastore,SKU-BEV-005,1,4000,Debit Card
+TX-JAK-W03-00273,2024-10-15 12:13:03,Jakarta - Central Megastore,SKU-BEV-004,1,9500,QRIS / E-Wallet
+TX-JAK-W03-00274,2024-10-21 18:11:55,Jakarta - Central Megastore,SKU-STA-002,1,32850,QRIS / E-Wallet
+TX-JAK-W03-00275,2024-10-19 19:52:18,Jakarta - Central Megastore,SKU-BEV-001,2,49000,QRIS / E-Wallet
+TX-JAK-W03-00276,2024-10-16 19:08:11,Jakarta - Central Megastore,SKU-STA-004,1,5000,QRIS / E-Wallet
+TX-JAK-W03-00277,2024-10-18 19:33:48,Jakarta - Central Megastore,SKU-BEV-005,1,4000,Debit Card
+TX-JAK-W03-00278,2024-10-15 20:48:48,Jakarta - Central Megastore,SKU-DAI-001,2,21500,Credit Card
+TX-JAK-W03-00279,2024-10-21 11:30:00,Jakarta - Central Megastore,SKU-FRE-001,8,37800,Credit Card
+TX-JAK-W03-00280,2024-10-18 20:13:30,Jakarta - Central Megastore,SKU-FRE-005,2,21000,Debit Card
+TX-JAK-W03-00281,2024-10-15 15:47:35,Jakarta - Central Megastore,SKU-FRE-002,1,24500,QRIS / E-Wallet
+TX-JAK-W03-00282,2024-10-15 17:51:38,Jakarta - Central Megastore,SKU-STA-005,1,13500,QRIS / E-Wallet
+TX-JAK-W03-00283,2024-10-16 10:28:53,Jakarta - Central Megastore,SKU-HOM-003,2,18500,Credit Card
+TX-JAK-W03-00284,2024-10-19 19:51:15,Jakarta - Central Megastore,SKU-STA-005,2,13500,Credit Card
+TX-JAK-W03-00285,2024-10-20 16:47:51,Jakarta - Central Megastore,SKU-FRE-005,1,21000,QRIS / E-Wallet
+TX-JAK-W03-00286,2024-10-16 16:42:16,Jakarta - Central Megastore,SKU-DAI-002,2,25000,QRIS / E-Wallet
+TX-JAK-W03-00287,2024-10-17 14:01:28,Jakarta - Central Megastore,SKU-FRE-005,3,21000,QRIS / E-Wallet
+TX-JAK-W03-00288,2024-10-17 20:58:22,Jakarta - Central Megastore,SKU-DAI-005,1,38950,Credit Card
+TX-JAK-W03-00289,2024-10-21 12:16:35,Jakarta - Central Megastore,SKU-HOM-003,2,18500,Credit Card
+TX-JAK-W03-00290,2024-10-15 18:51:11,Jakarta - Central Megastore,SKU-HOM-005,2,16500,Credit Card
+TX-JAK-W03-00291,2024-10-17 10:59:08,Jakarta - Central Megastore,SKU-BEV-001,2,49000,Credit Card
+TX-JAK-W03-00292,2024-10-19 21:48:10,Jakarta - Central Megastore,SKU-FRE-006,5,32500,Credit Card
+TX-JAK-W03-00293,2024-10-16 16:23:27,Jakarta - Central Megastore,SKU-FRE-003,3,34000,Debit Card
+TX-JAK-W03-00294,2024-10-21 20:13:47,Jakarta - Central Megastore,SKU-FRE-004,1,18500,QRIS / E-Wallet
+TX-JAK-W03-00295,2024-10-18 18:31:03,Jakarta - Central Megastore,SKU-BEV-002,2,10500,QRIS / E-Wallet
+TX-JAK-W03-00296,2024-10-21 19:05:06,Jakarta - Central Megastore,SKU-FRE-005,2,18900,Credit Card
+TX-JAK-W03-00297,2024-10-20 10:06:37,Jakarta - Central Megastore,SKU-HOM-001,1,26500,QRIS / E-Wallet
+TX-JAK-W03-00298,2024-10-16 16:46:07,Jakarta - Central Megastore,SKU-HOM-005,3,16500,QRIS / E-Wallet
+TX-JAK-W03-00299,2024-10-18 16:04:29,Jakarta - Central Megastore,SKU-FRE-001,1,39900,Credit Card
+TX-JAK-W03-00300,2024-10-20 18:01:26,Jakarta - Central Megastore,SKU-STA-004,1,5000,QRIS / E-Wallet
+TX-JAK-W03-00301,2024-10-15 19:18:58,Jakarta - Central Megastore,SKU-DAI-003,1,45000,Credit Card
+TX-JAK-W03-00302,2024-10-21 11:11:53,Jakarta - Central Megastore,SKU-FRE-005,1,18900,QRIS / E-Wallet
+TX-JAK-W03-00303,2024-10-17 16:17:59,Jakarta - Central Megastore,SKU-STA-002,1,36500,Debit Card
+TX-JAK-W03-00304,2024-10-17 10:27:21,Jakarta - Central Megastore,SKU-DAI-001,3,21500,Credit Card
+TX-JAK-W03-00305,2024-10-17 18:14:24,Jakarta - Central Megastore,SKU-DAI-005,3,38950,Credit Card
+TX-JAK-W03-00306,2024-10-15 11:52:28,Jakarta - Central Megastore,SKU-HOM-003,8,17575,Credit Card
+TX-JAK-W03-00307,2024-10-15 17:30:35,Jakarta - Central Megastore,SKU-DAI-001,3,20425,QRIS / E-Wallet
+TX-JAK-W03-00308,2024-10-16 14:44:20,Jakarta - Central Megastore,SKU-FRE-004,1,16650,QRIS / E-Wallet
+TX-JAK-W03-00309,2024-10-19 18:50:54,Jakarta - Central Megastore,SKU-STA-005,1,13500,Debit Card
+TX-JAK-W03-00310,2024-10-20 13:20:27,Jakarta - Central Megastore,SKU-STA-002,1,36500,Cash
+TX-JAK-W03-00311,2024-10-20 18:34:49,Jakarta - Central Megastore,SKU-FRE-004,1,18500,QRIS / E-Wallet
+TX-JAK-W03-00312,2024-10-16 09:20:16,Jakarta - Central Megastore,SKU-BEV-005,1,3800,QRIS / E-Wallet
+TX-JAK-W03-00313,2024-10-15 21:58:23,Jakarta - Central Megastore,SKU-DAI-003,4,45000,QRIS / E-Wallet
+TX-JAK-W03-00314,2024-10-21 21:00:36,Jakarta - Central Megastore,SKU-DAI-002,3,25000,Credit Card
+TX-JAK-W03-00315,2024-10-20 16:20:38,Jakarta - Central Megastore,SKU-HOM-002,2,41000,QRIS / E-Wallet
+TX-JAK-W03-00316,2024-10-15 10:56:16,Jakarta - Central Megastore,SKU-FRE-005,3,21000,Debit Card
+TX-JAK-W03-00317,2024-10-17 18:34:03,Jakarta - Central Megastore,SKU-FRE-006,1,32500,Credit Card
+TX-JAK-W03-00318,2024-10-21 13:50:17,Jakarta - Central Megastore,SKU-FRE-006,5,32500,Credit Card
+TX-JAK-W03-00319,2024-10-15 21:00:02,Jakarta - Central Megastore,SKU-FRE-003,4,34000,QRIS / E-Wallet
+TX-JAK-W03-00320,2024-10-18 13:22:16,Jakarta - Central Megastore,SKU-BEV-004,2,9500,Credit Card
+TX-JAK-W03-00321,2024-10-17 18:34:51,Jakarta - Central Megastore,SKU-FRE-005,1,21000,QRIS / E-Wallet
+TX-JAK-W03-00322,2024-10-17 21:35:37,Jakarta - Central Megastore,SKU-BEV-004,2,9500,QRIS / E-Wallet
+TX-JAK-W03-00323,2024-10-16 14:27:03,Jakarta - Central Megastore,SKU-HOM-004,1,25500,QRIS / E-Wallet
+TX-JAK-W03-00324,2024-10-18 17:47:05,Jakarta - Central Megastore,SKU-FRE-005,1,21000,QRIS / E-Wallet
+TX-JAK-W03-00325,2024-10-15 19:24:22,Jakarta - Central Megastore,SKU-FRE-002,1,24500,QRIS / E-Wallet
+TX-JAK-W03-00326,2024-10-20 11:36:21,Jakarta - Central Megastore,SKU-HOM-004,2,25500,QRIS / E-Wallet
+TX-JAK-W03-00327,2024-10-15 16:53:59,Jakarta - Central Megastore,SKU-FRE-002,3,24500,QRIS / E-Wallet
+TX-JAK-W03-00328,2024-10-20 16:17:30,Jakarta - Central Megastore,SKU-DAI-001,5,21500,Credit Card
+TX-JAK-W03-00329,2024-10-20 18:56:12,Jakarta - Central Megastore,SKU-HOM-003,3,18500,QRIS / E-Wallet
+TX-JAK-W03-00330,2024-10-15 18:57:14,Jakarta - Central Megastore,SKU-HOM-004,3,25500,QRIS / E-Wallet
+TX-JAK-W03-00331,2024-10-19 16:30:03,Jakarta - Central Megastore,SKU-FRE-001,1,42000,QRIS / E-Wallet
+TX-JAK-W03-00332,2024-10-18 16:58:18,Jakarta - Central Megastore,SKU-DAI-003,1,45000,QRIS / E-Wallet
+TX-JAK-W03-00333,2024-10-21 20:32:38,Jakarta - Central Megastore,SKU-BEV-004,4,9500,Credit Card
+TX-JAK-W03-00334,2024-10-15 20:34:14,Jakarta - Central Megastore,SKU-BEV-004,1,9500,QRIS / E-Wallet
+TX-JAK-W03-00335,2024-10-15 19:50:15,Jakarta - Central Megastore,SKU-HOM-002,3,41000,QRIS / E-Wallet
+TX-JAK-W03-00336,2024-10-20 18:17:49,Jakarta - Central Megastore,SKU-HOM-005,1,16500,Debit Card
+TX-JAK-W03-00337,2024-10-16 18:29:47,Jakarta - Central Megastore,SKU-FRE-004,2,16650,QRIS / E-Wallet
+TX-JAK-W03-00338,2024-10-21 13:53:19,Jakarta - Central Megastore,SKU-BEV-003,8,12350,Credit Card
+TX-JAK-W03-00339,2024-10-17 08:00:36,Jakarta - Central Megastore,SKU-STA-003,2,17500,Debit Card
+TX-JAK-W03-00340,2024-10-21 17:57:25,Jakarta - Central Megastore,SKU-HOM-002,1,36900,Credit Card
+TX-JAK-W03-00341,2024-10-20 18:35:47,Jakarta - Central Megastore,SKU-FRE-002,3,24500,Credit Card
+TX-JAK-W03-00342,2024-10-20 20:48:15,Jakarta - Central Megastore,SKU-FRE-005,1,21000,Credit Card
+TX-JAK-W03-00343,2024-10-18 15:16:54,Jakarta - Central Megastore,SKU-BEV-004,2,9025,Credit Card
+TX-JAK-W03-00344,2024-10-15 14:17:54,Jakarta - Central Megastore,SKU-STA-003,1,17500,QRIS / E-Wallet
+TX-JAK-W03-00345,2024-10-19 16:27:08,Jakarta - Central Megastore,SKU-DAI-001,3,21500,QRIS / E-Wallet
+TX-JAK-W03-00346,2024-10-18 19:27:27,Jakarta - Central Megastore,SKU-DAI-003,2,45000,QRIS / E-Wallet
+TX-JAK-W03-00347,2024-10-19 10:07:38,Jakarta - Central Megastore,SKU-BEV-005,1,4000,QRIS / E-Wallet
+TX-JAK-W03-00348,2024-10-17 11:36:42,Jakarta - Central Megastore,SKU-BEV-003,2,13000,QRIS / E-Wallet
+TX-JAK-W03-00349,2024-10-21 17:54:59,Jakarta - Central Megastore,SKU-FRE-002,3,24500,QRIS / E-Wallet
+TX-JAK-W03-00350,2024-10-21 19:20:36,Jakarta - Central Megastore,SKU-DAI-005,1,41000,Debit Card
+TX-JAK-W03-00351,2024-10-18 18:13:50,Jakarta - Central Megastore,SKU-STA-001,4,86000,Credit Card
+TX-JAK-W03-00352,2024-10-18 16:42:19,Jakarta - Central Megastore,SKU-STA-005,3,13500,Credit Card
+TX-JAK-W03-00353,2024-10-18 20:07:17,Jakarta - Central Megastore,SKU-FRE-005,1,21000,Debit Card
+TX-JAK-W03-00354,2024-10-18 20:03:08,Jakarta - Central Megastore,SKU-STA-004,5,4500,Credit Card
+TX-JAK-W03-00355,2024-10-20 10:23:18,Jakarta - Central Megastore,SKU-HOM-002,1,41000,Credit Card
+TX-JAK-W03-00356,2024-10-21 17:39:56,Jakarta - Central Megastore,SKU-HOM-004,2,25500,QRIS / E-Wallet
+TX-JAK-W03-00357,2024-10-17 15:40:13,Jakarta - Central Megastore,SKU-BEV-001,1,46550,QRIS / E-Wallet
+TX-JAK-W03-00358,2024-10-20 17:22:21,Jakarta - Central Megastore,SKU-BEV-002,2,10500,Credit Card
+TX-JAK-W03-00359,2024-10-18 20:48:43,Jakarta - Central Megastore,SKU-HOM-003,1,18500,QRIS / E-Wallet
+TX-JAK-W03-00360,2024-10-17 21:00:45,Jakarta - Central Megastore,SKU-DAI-004,4,46500,Cash
+TX-JAK-W03-00361,2024-10-17 20:49:00,Jakarta - Central Megastore,SKU-BEV-002,2,10500,Debit Card
+TX-JAK-W03-00362,2024-10-18 11:40:45,Jakarta - Central Megastore,SKU-DAI-003,2,45000,QRIS / E-Wallet
+TX-JAK-W03-00363,2024-10-17 18:56:35,Jakarta - Central Megastore,SKU-BEV-005,1,3800,Credit Card
+TX-JAK-W03-00364,2024-10-17 19:55:10,Jakarta - Central Megastore,SKU-BEV-001,2,49000,QRIS / E-Wallet
+TX-JAK-W03-00365,2024-10-18 09:26:59,Jakarta - Central Megastore,SKU-STA-001,1,86000,QRIS / E-Wallet
+TX-JAK-W03-00366,2024-10-20 12:29:27,Jakarta - Central Megastore,SKU-BEV-004,2,9500,Credit Card
+TX-JAK-W03-00367,2024-10-20 19:38:52,Jakarta - Central Megastore,SKU-STA-005,3,13500,Credit Card
+TX-JAK-W03-00368,2024-10-15 10:30:38,Jakarta - Central Megastore,SKU-DAI-002,3,25000,QRIS / E-Wallet
+TX-JAK-W03-00369,2024-10-16 16:55:49,Jakarta - Central Megastore,SKU-BEV-001,1,49000,QRIS / E-Wallet
+TX-JAK-W03-00370,2024-10-18 11:18:36,Jakarta - Central Megastore,SKU-FRE-004,8,18500,QRIS / E-Wallet
+TX-JAK-W03-00371,2024-10-20 16:21:01,Jakarta - Central Megastore,SKU-STA-002,3,36500,Debit Card
+TX-JAK-W03-00372,2024-10-17 17:22:02,Jakarta - Central Megastore,SKU-FRE-006,1,32500,QRIS / E-Wallet
+TX-JAK-W03-00373,2024-10-19 16:03:30,Jakarta - Central Megastore,SKU-STA-006,2,24500,QRIS / E-Wallet
+TX-JAK-W03-00374,2024-10-20 09:33:04,Jakarta - Central Megastore,SKU-HOM-003,1,18500,Credit Card
+TX-JAK-W03-00375,2024-10-21 18:01:09,Jakarta - Central Megastore,SKU-FRE-001,1,42000,QRIS / E-Wallet
+TX-JAK-W03-00376,2024-10-16 19:27:36,Jakarta - Central Megastore,SKU-FRE-003,3,34000,Credit Card
+TX-JAK-W03-00377,2024-10-19 13:35:00,Jakarta - Central Megastore,SKU-STA-005,1,13500,Credit Card
+TX-JAK-W03-00378,2024-10-17 20:39:07,Jakarta - Central Megastore,SKU-BEV-002,1,10500,Credit Card
+TX-JAK-W03-00379,2024-10-17 15:16:02,Jakarta - Central Megastore,SKU-FRE-004,1,16650,Credit Card
+TX-JAK-W03-00380,2024-10-19 16:38:57,Jakarta - Central Megastore,SKU-FRE-003,1,34000,QRIS / E-Wallet
+TX-JAK-W03-00381,2024-10-17 11:05:41,Jakarta - Central Megastore,SKU-STA-006,1,24500,Debit Card
+TX-JAK-W03-00382,2024-10-19 19:47:03,Jakarta - Central Megastore,SKU-HOM-005,8,16500,QRIS / E-Wallet
+TX-JAK-W03-00383,2024-10-18 18:41:37,Jakarta - Central Megastore,SKU-STA-004,1,5000,Debit Card
+TX-JAK-W03-00384,2024-10-17 19:35:43,Jakarta - Central Megastore,SKU-STA-006,1,24500,Debit Card
+TX-JAK-W03-00385,2024-10-20 18:18:56,Jakarta - Central Megastore,SKU-DAI-003,1,45000,QRIS / E-Wallet
+TX-JAK-W03-00386,2024-10-18 18:15:19,Jakarta - Central Megastore,SKU-STA-004,2,5000,QRIS / E-Wallet
+TX-JAK-W03-00387,2024-10-20 13:52:46,Jakarta - Central Megastore,SKU-STA-002,1,36500,Credit Card
+TX-JAK-W03-00388,2024-10-20 19:29:36,Jakarta - Central Megastore,SKU-DAI-003,1,45000,QRIS / E-Wallet
+TX-JAK-W03-00389,2024-10-15 20:21:22,Jakarta - Central Megastore,SKU-FRE-002,1,24500,Credit Card
+TX-JAK-W03-00390,2024-10-16 13:53:41,Jakarta - Central Megastore,SKU-FRE-004,2,18500,Credit Card
+TX-JAK-W03-00391,2024-10-16 18:09:25,Jakarta - Central Megastore,SKU-DAI-002,5,25000,Credit Card
+TX-JAK-W03-00392,2024-10-18 17:15:46,Jakarta - Central Megastore,SKU-FRE-002,2,24500,Credit Card
+TX-JAK-W03-00393,2024-10-17 19:05:51,Jakarta - Central Megastore,SKU-HOM-005,1,16500,QRIS / E-Wallet
+TX-JAK-W03-00394,2024-10-16 16:30:16,Jakarta - Central Megastore,SKU-DAI-002,1,25000,Debit Card
+TX-JAK-W03-00395,2024-10-15 09:01:28,Jakarta - Central Megastore,SKU-HOM-002,1,41000,Credit Card
+TX-JAK-W03-00396,2024-10-19 15:39:50,Jakarta - Central Megastore,SKU-FRE-005,1,21000,Credit Card
+TX-JAK-W03-00397,2024-10-15 18:31:14,Jakarta - Central Megastore,SKU-STA-005,1,13500,QRIS / E-Wallet
+TX-JAK-W03-00398,2024-10-17 08:04:45,Jakarta - Central Megastore,SKU-STA-006,4,24500,QRIS / E-Wallet
+TX-JAK-W03-00399,2024-10-15 11:49:51,Jakarta - Central Megastore,SKU-HOM-004,1,25500,QRIS / E-Wallet
+TX-JAK-W03-00400,2024-10-15 21:11:27,Jakarta - Central Megastore,SKU-FRE-002,1,24500,QRIS / E-Wallet
+TX-JAK-W03-00401,2024-10-19 15:51:22,Jakarta - Central Megastore,SKU-STA-006,1,24500,QRIS / E-Wallet
+TX-JAK-W03-00402,2024-10-16 19:42:05,Jakarta - Central Megastore,SKU-HOM-003,1,18500,QRIS / E-Wallet
+TX-JAK-W03-00403,2024-10-17 14:28:53,Jakarta - Central Megastore,SKU-STA-004,1,5000,Debit Card
+TX-JAK-W03-00404,2024-10-18 10:02:46,Jakarta - Central Megastore,SKU-DAI-005,2,41000,Credit Card
+TX-JAK-W03-00405,2024-10-18 13:12:05,Jakarta - Central Megastore,SKU-FRE-003,4,34000,QRIS / E-Wallet
+TX-JAK-W03-00406,2024-10-15 19:14:00,Jakarta - Central Megastore,SKU-HOM-005,1,16500,Debit Card
+TX-JAK-W03-00407,2024-10-21 21:13:29,Jakarta - Central Megastore,SKU-FRE-003,1,34000,Credit Card
+TX-JAK-W03-00408,2024-10-20 18:05:53,Jakarta - Central Megastore,SKU-HOM-001,4,26500,Credit Card
+TX-JAK-W03-00409,2024-10-17 17:26:10,Jakarta - Central Megastore,SKU-DAI-003,1,45000,Credit Card
+TX-JAK-W03-00410,2024-10-21 12:55:10,Jakarta - Central Megastore,SKU-FRE-005,5,21000,QRIS / E-Wallet
+TX-JAK-W03-00411,2024-10-15 15:13:33,Jakarta - Central Megastore,SKU-FRE-005,1,21000,Credit Card
+TX-JAK-W03-00412,2024-10-18 20:03:10,Jakarta - Central Megastore,SKU-STA-005,4,13500,QRIS / E-Wallet
+TX-JAK-W03-00413,2024-10-17 13:34:46,Jakarta - Central Megastore,SKU-BEV-004,1,9500,Credit Card
+TX-JAK-W03-00414,2024-10-15 19:45:54,Jakarta - Central Megastore,SKU-FRE-003,1,34000,Cash
+TX-JAK-W03-00415,2024-10-17 10:57:20,Jakarta - Central Megastore,SKU-FRE-005,2,19950,Credit Card
+TX-JAK-W03-00416,2024-10-19 20:39:58,Jakarta - Central Megastore,SKU-FRE-001,4,39900,Credit Card
+TX-JAK-W03-00417,2024-10-15 19:09:30,Jakarta - Central Megastore,SKU-STA-006,1,24500,Credit Card
+TX-JAK-W03-00418,2024-10-20 19:50:59,Jakarta - Central Megastore,SKU-DAI-003,8,45000,Credit Card
+TX-JAK-W03-00419,2024-10-18 15:54:20,Jakarta - Central Megastore,SKU-FRE-001,1,42000,Debit Card
+TX-JAK-W03-00420,2024-10-18 11:30:22,Jakarta - Central Megastore,SKU-FRE-001,1,42000,QRIS / E-Wallet
+TX-JAK-W03-00421,2024-10-18 19:48:03,Jakarta - Central Megastore,SKU-DAI-002,1,25000,Credit Card
+TX-JAK-W03-00422,2024-10-20 16:48:07,Jakarta - Central Megastore,SKU-DAI-002,3,25000,QRIS / E-Wallet
+TX-JAK-W03-00423,2024-10-17 19:47:33,Jakarta - Central Megastore,SKU-DAI-003,1,45000,QRIS / E-Wallet
+TX-JAK-W03-00424,2024-10-15 13:35:52,Jakarta - Central Megastore,SKU-HOM-002,3,41000,QRIS / E-Wallet
+TX-JAK-W03-00425,2024-10-19 09:04:36,Jakarta - Central Megastore,SKU-STA-006,1,24500,QRIS / E-Wallet
+TX-JAK-W03-00426,2024-10-18 09:10:25,Jakarta - Central Megastore,SKU-HOM-001,1,26500,Debit Card
+TX-JAK-W03-00427,2024-10-17 19:16:17,Jakarta - Central Megastore,SKU-HOM-002,2,41000,QRIS / E-Wallet
+TX-JAK-W03-00428,2024-10-17 18:39:59,Jakarta - Central Megastore,SKU-DAI-005,1,41000,QRIS / E-Wallet
+TX-JAK-W03-00429,2024-10-21 17:33:34,Jakarta - Central Megastore,SKU-FRE-004,1,18500,QRIS / E-Wallet
+TX-JAK-W03-00430,2024-10-17 19:14:28,Jakarta - Central Megastore,SKU-BEV-003,2,13000,Cash
+TX-JAK-W03-00431,2024-10-16 15:16:56,Jakarta - Central Megastore,SKU-FRE-006,2,29250,QRIS / E-Wallet
+TX-JAK-W03-00432,2024-10-16 13:26:46,Jakarta - Central Megastore,SKU-STA-005,2,13500,QRIS / E-Wallet
+TX-JAK-W03-00433,2024-10-21 20:00:28,Jakarta - Central Megastore,SKU-FRE-004,8,18500,QRIS / E-Wallet
+TX-JAK-W03-00434,2024-10-20 08:27:34,Jakarta - Central Megastore,SKU-STA-004,1,5000,QRIS / E-Wallet
+TX-JAK-W03-00435,2024-10-19 16:42:59,Jakarta - Central Megastore,SKU-DAI-003,1,45000,Credit Card
+TX-JAK-W03-00436,2024-10-18 15:06:43,Jakarta - Central Megastore,SKU-BEV-002,1,10500,Debit Card
+TX-JAK-W03-00437,2024-10-21 10:02:01,Jakarta - Central Megastore,SKU-BEV-004,3,9500,QRIS / E-Wallet
+TX-JAK-W03-00438,2024-10-21 19:22:48,Jakarta - Central Megastore,SKU-DAI-005,5,41000,Credit Card
+TX-JAK-W03-00439,2024-10-15 08:28:58,Jakarta - Central Megastore,SKU-BEV-004,1,9500,Credit Card
+TX-JAK-W03-00440,2024-10-17 14:27:06,Jakarta - Central Megastore,SKU-DAI-001,2,21500,Credit Card
+TX-JAK-W03-00441,2024-10-21 09:27:31,Jakarta - Central Megastore,SKU-HOM-002,1,41000,Credit Card
+TX-JAK-W03-00442,2024-10-21 19:35:48,Jakarta - Central Megastore,SKU-DAI-004,1,46500,QRIS / E-Wallet
+TX-JAK-W03-00443,2024-10-16 08:40:37,Jakarta - Central Megastore,SKU-DAI-001,3,21500,QRIS / E-Wallet
+TX-JAK-W03-00444,2024-10-16 18:39:31,Jakarta - Central Megastore,SKU-FRE-006,2,32500,Cash
+TX-JAK-W03-00445,2024-10-18 20:17:50,Jakarta - Central Megastore,SKU-BEV-003,2,13000,Credit Card
+TX-JAK-W03-00446,2024-10-15 12:49:02,Jakarta - Central Megastore,SKU-BEV-005,1,4000,QRIS / E-Wallet
+TX-JAK-W03-00447,2024-10-17 18:40:56,Jakarta - Central Megastore,SKU-STA-001,3,86000,Debit Card
+TX-JAK-W03-00448,2024-10-21 17:05:11,Jakarta - Central Megastore,SKU-STA-002,2,36500,Credit Card
+TX-JAK-W03-00449,2024-10-21 11:34:13,Jakarta - Central Megastore,SKU-BEV-003,1,13000,Debit Card
+TX-JAK-W03-00450,2024-10-19 09:22:31,Jakarta - Central Megastore,SKU-FRE-002,3,24500,QRIS / E-Wallet
+TX-JAK-W03-00451,2024-10-18 19:10:45,Jakarta - Central Megastore,SKU-STA-004,1,5000,Credit Card
+TX-JAK-W03-00452,2024-10-18 10:57:23,Jakarta - Central Megastore,SKU-DAI-003,4,45000,Debit Card
+TX-JAK-W03-00453,2024-10-19 11:07:25,Jakarta - Central Megastore,SKU-STA-004,1,5000,QRIS / E-Wallet
+TX-JAK-W03-00454,2024-10-20 15:36:25,Jakarta - Central Megastore,SKU-FRE-002,4,23275,Credit Card
+TX-JAK-W03-00455,2024-10-18 20:47:12,Jakarta - Central Megastore,SKU-FRE-003,1,30600,QRIS / E-Wallet
+TX-JAK-W03-00456,2024-10-17 13:55:24,Jakarta - Central Megastore,SKU-STA-005,2,13500,QRIS / E-Wallet
+TX-JAK-W03-00457,2024-10-15 17:11:20,Jakarta - Central Megastore,SKU-HOM-001,4,26500,Debit Card
+TX-JAK-W03-00458,2024-10-15 15:17:01,Jakarta - Central Megastore,SKU-STA-001,2,86000,Debit Card
+TX-JAK-W03-00459,2024-10-21 12:57:41,Jakarta - Central Megastore,SKU-STA-001,3,86000,QRIS / E-Wallet
+TX-JAK-W03-00460,2024-10-21 17:12:40,Jakarta - Central Megastore,SKU-BEV-004,4,9500,Credit Card
+TX-JAK-W03-00461,2024-10-15 18:27:24,Jakarta - Central Megastore,SKU-HOM-002,1,41000,QRIS / E-Wallet
+TX-JAK-W03-00462,2024-10-16 19:48:51,Jakarta - Central Megastore,SKU-STA-004,3,5000,QRIS / E-Wallet
+TX-JAK-W03-00463,2024-10-15 13:03:14,Jakarta - Central Megastore,SKU-BEV-002,2,10500,Credit Card
+TX-JAK-W03-00464,2024-10-18 08:34:38,Jakarta - Central Megastore,SKU-STA-001,2,81700,Credit Card
+TX-JAK-W03-00465,2024-10-15 15:36:55,Jakarta - Central Megastore,SKU-STA-002,3,36500,QRIS / E-Wallet
+TX-JAK-W03-00466,2024-10-21 08:18:29,Jakarta - Central Megastore,SKU-STA-006,4,22050,Credit Card
+TX-JAK-W03-00467,2024-10-17 18:52:15,Jakarta - Central Megastore,SKU-STA-001,1,86000,QRIS / E-Wallet
+TX-JAK-W03-00468,2024-10-20 17:01:10,Jakarta - Central Megastore,SKU-STA-001,3,86000,QRIS / E-Wallet
+TX-JAK-W03-00469,2024-10-16 08:49:03,Jakarta - Central Megastore,SKU-DAI-004,1,46500,QRIS / E-Wallet
+TX-JAK-W03-00470,2024-10-21 11:39:34,Jakarta - Central Megastore,SKU-STA-003,4,17500,Credit Card
+TX-JAK-W03-00471,2024-10-17 16:57:34,Jakarta - Central Megastore,SKU-HOM-005,2,16500,QRIS / E-Wallet
+TX-JAK-W03-00472,2024-10-18 13:24:10,Jakarta - Central Megastore,SKU-HOM-003,2,18500,Credit Card
+TX-JAK-W03-00473,2024-10-18 12:20:14,Jakarta - Central Megastore,SKU-DAI-003,1,45000,QRIS / E-Wallet
+TX-JAK-W03-00474,2024-10-19 14:20:53,Jakarta - Central Megastore,SKU-FRE-006,1,32500,QRIS / E-Wallet
+TX-JAK-W03-00475,2024-10-16 13:05:05,Jakarta - Central Megastore,SKU-DAI-003,3,45000,Credit Card
+TX-JAK-W03-00476,2024-10-21 21:22:00,Jakarta - Central Megastore,SKU-HOM-002,2,41000,Cash
+TX-JAK-W03-00477,2024-10-19 18:07:56,Jakarta - Central Megastore,SKU-DAI-003,2,45000,Credit Card
+TX-JAK-W03-00478,2024-10-17 18:52:18,Jakarta - Central Megastore,SKU-DAI-004,1,46500,Credit Card
+TX-JAK-W03-00479,2024-10-21 08:16:40,Jakarta - Central Megastore,SKU-HOM-001,4,23850,Credit Card
+TX-JAK-W03-00480,2024-10-17 10:27:37,Jakarta - Central Megastore,SKU-STA-005,2,13500,QRIS / E-Wallet
+TX-JAK-W03-00481,2024-10-21 11:26:44,Jakarta - Central Megastore,SKU-STA-005,2,13500,QRIS / E-Wallet
+TX-JAK-W03-00482,2024-10-19 19:37:16,Jakarta - Central Megastore,SKU-HOM-005,1,16500,Debit Card
+TX-JAK-W03-00483,2024-10-16 09:59:09,Jakarta - Central Megastore,SKU-DAI-001,2,21500,QRIS / E-Wallet
+TX-JAK-W03-00484,2024-10-15 15:03:23,Jakarta - Central Megastore,SKU-HOM-001,1,26500,QRIS / E-Wallet
+TX-JAK-W03-00485,2024-10-15 11:53:52,Jakarta - Central Megastore,SKU-BEV-003,3,13000,QRIS / E-Wallet
+TX-JAK-W03-00486,2024-10-21 13:05:08,Jakarta - Central Megastore,SKU-BEV-003,2,13000,Debit Card
+TX-JAK-W03-00487,2024-10-19 12:27:24,Jakarta - Central Megastore,SKU-STA-003,2,17500,QRIS / E-Wallet
+TX-JAK-W03-00488,2024-10-16 20:22:43,Jakarta - Central Megastore,SKU-STA-003,2,17500,QRIS / E-Wallet
+TX-JAK-W03-00489,2024-10-20 20:44:38,Jakarta - Central Megastore,SKU-STA-004,8,5000,Cash
+TX-JAK-W03-00490,2024-10-19 18:23:02,Jakarta - Central Megastore,SKU-HOM-001,3,26500,Cash
+TX-JAK-W03-00491,2024-10-17 15:14:50,Jakarta - Central Megastore,SKU-FRE-004,2,16650,Credit Card
+TX-JAK-W03-00492,2024-10-19 17:30:56,Jakarta - Central Megastore,SKU-BEV-001,1,49000,Cash
+TX-JAK-W03-00493,2024-10-21 09:12:00,Jakarta - Central Megastore,SKU-STA-003,1,17500,QRIS / E-Wallet
+TX-JAK-W03-00494,2024-10-21 12:33:33,Jakarta - Central Megastore,SKU-STA-004,2,5000,Credit Card
+TX-JAK-W03-00495,2024-10-18 08:09:20,Jakarta - Central Megastore,SKU-HOM-001,1,26500,Credit Card
+TX-JAK-W03-00496,2024-10-18 08:00:01,Jakarta - Central Megastore,SKU-FRE-004,3,18500,Debit Card
+TX-JAK-W03-00497,2024-10-18 20:27:32,Jakarta - Central Megastore,SKU-BEV-005,1,4000,Credit Card
+TX-JAK-W03-00498,2024-10-16 15:47:10,Jakarta - Central Megastore,SKU-BEV-004,1,9500,Credit Card
+TX-JAK-W03-00499,2024-10-18 20:12:26,Jakarta - Central Megastore,SKU-FRE-004,2,18500,Cash
+TX-JAK-W03-00500,2024-10-18 12:03:53,Jakarta - Central Megastore,SKU-FRE-002,2,24500,Cash
+TX-JAK-W03-00501,2024-10-16 12:54:02,Jakarta - Central Megastore,SKU-FRE-002,2,24500,Credit Card
+TX-JAK-W03-00502,2024-10-19 17:18:29,Jakarta - Central Megastore,SKU-FRE-004,1,18500,Credit Card
+TX-JAK-W03-00503,2024-10-15 17:59:25,Jakarta - Central Megastore,SKU-FRE-001,1,42000,Credit Card
+TX-JAK-W03-00504,2024-10-20 19:41:53,Jakarta - Central Megastore,SKU-HOM-005,4,16500,QRIS / E-Wallet
+TX-JAK-W03-00505,2024-10-19 20:43:11,Jakarta - Central Megastore,SKU-STA-002,2,36500,Debit Card
+TX-JAK-W03-00506,2024-10-19 20:24:00,Jakarta - Central Megastore,SKU-FRE-006,1,32500,Debit Card
+TX-JAK-W03-00507,2024-10-21 19:43:58,Jakarta - Central Megastore,SKU-STA-002,2,36500,QRIS / E-Wallet
+TX-JAK-W03-00508,2024-10-19 09:46:55,Jakarta - Central Megastore,SKU-FRE-005,1,21000,Credit Card
+TX-JAK-W03-00509,2024-10-18 14:59:01,Jakarta - Central Megastore,SKU-BEV-005,1,4000,Credit Card
+TX-JAK-W03-00510,2024-10-19 11:40:18,Jakarta - Central Megastore,SKU-FRE-004,1,18500,Credit Card
+TX-JAK-W03-00511,2024-10-19 16:13:07,Jakarta - Central Megastore,SKU-FRE-006,1,32500,QRIS / E-Wallet
+TX-JAK-W03-00512,2024-10-19 18:39:34,Jakarta - Central Megastore,SKU-HOM-005,4,16500,Credit Card
+TX-JAK-W03-00513,2024-10-17 20:29:35,Jakarta - Central Megastore,SKU-FRE-005,2,19950,Credit Card
+TX-JAK-W03-00514,2024-10-17 19:34:15,Jakarta - Central Megastore,SKU-STA-005,1,13500,Credit Card
+TX-JAK-W03-00515,2024-10-19 15:44:29,Jakarta - Central Megastore,SKU-STA-003,4,17500,QRIS / E-Wallet
+TX-JAK-W03-00516,2024-10-16 11:04:42,Jakarta - Central Megastore,SKU-STA-001,8,86000,QRIS / E-Wallet
+TX-JAK-W03-00517,2024-10-18 18:26:19,Jakarta - Central Megastore,SKU-HOM-004,1,24225,Credit Card
+TX-JAK-W03-00518,2024-10-19 16:43:19,Jakarta - Central Megastore,SKU-FRE-005,1,21000,Credit Card
+TX-JAK-W03-00519,2024-10-19 08:44:13,Jakarta - Central Megastore,SKU-DAI-001,1,21500,Cash
+TX-JAK-W03-00520,2024-10-21 14:59:53,Jakarta - Central Megastore,SKU-BEV-004,1,9500,QRIS / E-Wallet
+TX-JAK-W03-00521,2024-10-21 17:31:01,Jakarta - Central Megastore,SKU-STA-001,1,86000,QRIS / E-Wallet
+TX-JAK-W03-00522,2024-10-17 16:40:06,Jakarta - Central Megastore,SKU-STA-006,1,24500,QRIS / E-Wallet
+TX-JAK-W03-00523,2024-10-15 13:10:07,Jakarta - Central Megastore,SKU-HOM-003,3,18500,QRIS / E-Wallet
+TX-JAK-W03-00524,2024-10-16 13:38:38,Jakarta - Central Megastore,SKU-HOM-004,1,25500,QRIS / E-Wallet
+TX-JAK-W03-00525,2024-10-21 11:34:10,Jakarta - Central Megastore,SKU-BEV-002,1,10500,QRIS / E-Wallet
+TX-JAK-W03-00526,2024-10-20 19:30:26,Jakarta - Central Megastore,SKU-BEV-005,1,4000,QRIS / E-Wallet
+TX-JAK-W03-00527,2024-10-15 20:28:33,Jakarta - Central Megastore,SKU-FRE-006,1,30875,QRIS / E-Wallet
+TX-JAK-W03-00528,2024-10-15 18:21:28,Jakarta - Central Megastore,SKU-STA-006,1,24500,QRIS / E-Wallet
+TX-JAK-W03-00529,2024-10-15 17:44:31,Jakarta - Central Megastore,SKU-STA-001,2,86000,QRIS / E-Wallet
+TX-JAK-W03-00530,2024-10-20 11:57:21,Jakarta - Central Megastore,SKU-BEV-004,2,9500,QRIS / E-Wallet
+TX-JAK-W03-00531,2024-10-19 19:25:29,Jakarta - Central Megastore,SKU-DAI-005,1,41000,Credit Card
+TX-JAK-W03-00532,2024-10-18 12:45:26,Jakarta - Central Megastore,SKU-BEV-004,1,9500,QRIS / E-Wallet
+TX-JAK-W03-00533,2024-10-15 11:49:16,Jakarta - Central Megastore,SKU-HOM-002,1,41000,QRIS / E-Wallet
+TX-JAK-W03-00534,2024-10-16 17:42:34,Jakarta - Central Megastore,SKU-DAI-002,2,22500,Credit Card
+TX-JAK-W03-00535,2024-10-21 12:34:42,Jakarta - Central Megastore,SKU-FRE-001,3,42000,QRIS / E-Wallet
+TX-JAK-W03-00536,2024-10-17 18:16:27,Jakarta - Central Megastore,SKU-BEV-003,2,13000,QRIS / E-Wallet
+TX-JAK-W03-00537,2024-10-18 19:05:03,Jakarta - Central Megastore,SKU-BEV-001,1,49000,Credit Card
+TX-JAK-W03-00538,2024-10-20 17:35:58,Jakarta - Central Megastore,SKU-STA-002,1,36500,Debit Card
+TX-JAK-W03-00539,2024-10-20 13:49:37,Jakarta - Central Megastore,SKU-BEV-004,1,9500,QRIS / E-Wallet
+TX-JAK-W03-00540,2024-10-17 08:25:02,Jakarta - Central Megastore,SKU-DAI-003,1,45000,Debit Card
+TX-JAK-W03-00541,2024-10-18 19:54:24,Jakarta - Central Megastore,SKU-STA-006,2,24500,Credit Card
+TX-JAK-W03-00542,2024-10-15 13:50:02,Jakarta - Central Megastore,SKU-BEV-001,2,49000,QRIS / E-Wallet
+TX-JAK-W03-00543,2024-10-19 11:25:22,Jakarta - Central Megastore,SKU-HOM-002,3,41000,QRIS / E-Wallet
+TX-JAK-W03-00544,2024-10-17 20:59:46,Jakarta - Central Megastore,SKU-FRE-003,1,34000,Credit Card
+TX-JAK-W03-00545,2024-10-19 19:54:25,Jakarta - Central Megastore,SKU-STA-004,1,5000,Credit Card
+TX-JAK-W03-00546,2024-10-17 19:41:44,Jakarta - Central Megastore,SKU-HOM-004,1,25500,Debit Card
+TX-JAK-W03-00547,2024-10-17 12:45:08,Jakarta - Central Megastore,SKU-STA-004,1,5000,Credit Card
+TX-JAK-W03-00548,2024-10-18 18:52:12,Jakarta - Central Megastore,SKU-HOM-004,1,25500,QRIS / E-Wallet
+TX-JAK-W03-00549,2024-10-15 15:25:23,Jakarta - Central Megastore,SKU-FRE-002,3,23275,Credit Card
+TX-JAK-W03-00550,2024-10-15 09:28:03,Jakarta - Central Megastore,SKU-DAI-004,2,46500,QRIS / E-Wallet
+TX-JAK-W03-00551,2024-10-15 19:52:31,Jakarta - Central Megastore,SKU-STA-003,1,17500,QRIS / E-Wallet
+TX-JAK-W03-00552,2024-10-20 11:02:01,Jakarta - Central Megastore,SKU-HOM-003,1,18500,Cash
+TX-JAK-W03-00553,2024-10-18 20:16:15,Jakarta - Central Megastore,SKU-DAI-004,1,46500,QRIS / E-Wallet
+TX-JAK-W03-00554,2024-10-20 15:08:58,Jakarta - Central Megastore,SKU-FRE-006,1,32500,QRIS / E-Wallet
+TX-JAK-W03-00555,2024-10-21 14:12:18,Jakarta - Central Megastore,SKU-BEV-002,1,10500,Debit Card
+TX-JAK-W03-00556,2024-10-15 10:26:00,Jakarta - Central Megastore,SKU-DAI-003,1,45000,Credit Card
+TX-JAK-W03-00557,2024-10-17 12:53:57,Jakarta - Central Megastore,SKU-STA-003,5,17500,Credit Card
+TX-JAK-W03-00558,2024-10-17 17:57:35,Jakarta - Central Megastore,SKU-HOM-004,1,25500,Debit Card
+TX-JAK-W03-00559,2024-10-16 10:46:04,Jakarta - Central Megastore,SKU-HOM-005,2,16500,QRIS / E-Wallet
+TX-JAK-W03-00560,2024-10-21 20:47:50,Jakarta - Central Megastore,SKU-BEV-001,3,49000,QRIS / E-Wallet
+TX-JAK-W03-00561,2024-10-21 19:25:59,Jakarta - Central Megastore,SKU-HOM-004,5,25500,QRIS / E-Wallet
+TX-JAK-W03-00562,2024-10-20 13:08:38,Jakarta - Central Megastore,SKU-FRE-001,5,42000,QRIS / E-Wallet
+TX-JAK-W03-00563,2024-10-20 18:14:14,Jakarta - Central Megastore,SKU-DAI-003,3,40500,Credit Card
+TX-JAK-W03-00564,2024-10-17 14:29:33,Jakarta - Central Megastore,SKU-BEV-004,1,9025,Credit Card
+TX-JAK-W03-00565,2024-10-20 18:56:45,Jakarta - Central Megastore,SKU-STA-006,1,22050,Debit Card
+TX-JAK-W03-00566,2024-10-18 11:40:40,Jakarta - Central Megastore,SKU-HOM-003,3,18500,Debit Card
+TX-JAK-W03-00567,2024-10-18 11:55:50,Jakarta - Central Megastore,SKU-DAI-005,2,41000,Credit Card
+TX-JAK-W03-00568,2024-10-17 11:50:00,Jakarta - Central Megastore,SKU-FRE-004,1,18500,Credit Card
+TX-JAK-W03-00569,2024-10-21 10:02:38,Jakarta - Central Megastore,SKU-DAI-005,2,41000,QRIS / E-Wallet
+TX-JAK-W03-00570,2024-10-16 17:10:37,Jakarta - Central Megastore,SKU-STA-005,2,13500,Credit Card
+TX-JAK-W03-00571,2024-10-16 11:32:08,Jakarta - Central Megastore,SKU-STA-005,1,13500,Cash
+TX-JAK-W03-00572,2024-10-18 21:03:58,Jakarta - Central Megastore,SKU-FRE-002,3,24500,Credit Card
+TX-JAK-W03-00573,2024-10-15 08:41:23,Jakarta - Central Megastore,SKU-BEV-001,1,49000,QRIS / E-Wallet
+TX-JAK-W03-00574,2024-10-21 19:33:47,Jakarta - Central Megastore,SKU-FRE-005,1,21000,Cash
+TX-JAK-W03-00575,2024-10-18 14:07:41,Jakarta - Central Megastore,SKU-BEV-001,1,49000,QRIS / E-Wallet
+TX-JAK-W03-00576,2024-10-17 13:45:55,Jakarta - Central Megastore,SKU-STA-004,1,5000,Credit Card
+TX-JAK-W03-00577,2024-10-18 19:13:04,Jakarta - Central Megastore,SKU-FRE-002,5,24500,QRIS / E-Wallet
+TX-JAK-W03-00578,2024-10-20 13:20:59,Jakarta - Central Megastore,SKU-BEV-005,1,4000,Credit Card
+TX-JAK-W03-00579,2024-10-17 19:39:01,Jakarta - Central Megastore,SKU-HOM-003,2,18500,Credit Card
+TX-JAK-W03-00580,2024-10-21 11:33:10,Jakarta - Central Megastore,SKU-STA-003,1,17500,QRIS / E-Wallet
+TX-JAK-W03-00581,2024-10-18 13:09:06,Jakarta - Central Megastore,SKU-DAI-005,8,41000,QRIS / E-Wallet
+TX-JAK-W03-00582,2024-10-17 18:35:32,Jakarta - Central Megastore,SKU-BEV-003,2,13000,Credit Card
+TX-JAK-W03-00583,2024-10-18 09:03:23,Jakarta - Central Megastore,SKU-BEV-003,3,13000,Credit Card
+TX-JAK-W03-00584,2024-10-20 18:40:25,Jakarta - Central Megastore,SKU-HOM-004,5,25500,QRIS / E-Wallet
+TX-JAK-W03-00585,2024-10-18 15:59:16,Jakarta - Central Megastore,SKU-STA-003,2,17500,Debit Card
+TX-JAK-W03-00586,2024-10-16 11:21:28,Jakarta - Central Megastore,SKU-STA-003,1,16625,Credit Card
+TX-JAK-W03-00587,2024-10-19 10:47:31,Jakarta - Central Megastore,SKU-DAI-001,1,21500,Cash
+TX-JAK-W03-00588,2024-10-20 19:15:28,Jakarta - Central Megastore,SKU-HOM-002,2,41000,Credit Card
+TX-JAK-W03-00589,2024-10-17 12:41:12,Jakarta - Central Megastore,SKU-DAI-001,2,21500,Debit Card
+TX-JAK-W03-00590,2024-10-16 15:51:06,Jakarta - Central Megastore,SKU-HOM-005,3,16500,QRIS / E-Wallet
+TX-JAK-W03-00591,2024-10-15 19:51:37,Jakarta - Central Megastore,SKU-FRE-003,2,34000,Credit Card
+TX-JAK-W03-00592,2024-10-17 16:45:56,Jakarta - Central Megastore,SKU-HOM-005,2,16500,QRIS / E-Wallet
+TX-JAK-W03-00593,2024-10-16 18:01:06,Jakarta - Central Megastore,SKU-HOM-003,1,17575,QRIS / E-Wallet
+TX-JAK-W03-00594,2024-10-19 18:20:10,Jakarta - Central Megastore,SKU-HOM-002,1,41000,Debit Card
+TX-JAK-W03-00595,2024-10-19 19:31:06,Jakarta - Central Megastore,SKU-DAI-003,1,45000,QRIS / E-Wallet
+TX-JAK-W03-00596,2024-10-16 10:41:28,Jakarta - Central Megastore,SKU-BEV-005,2,4000,QRIS / E-Wallet
+TX-JAK-W03-00597,2024-10-20 12:19:52,Jakarta - Central Megastore,SKU-BEV-001,1,49000,Debit Card
+TX-JAK-W03-00598,2024-10-19 19:47:06,Jakarta - Central Megastore,SKU-HOM-001,3,26500,Credit Card
+TX-JAK-W03-00599,2024-10-16 11:01:51,Jakarta - Central Megastore,SKU-STA-003,1,17500,Credit Card
+TX-JAK-W03-00600,2024-10-18 13:39:49,Jakarta - Central Megastore,SKU-FRE-006,2,32500,Debit Card
+TX-JAK-W03-00601,2024-10-20 20:55:56,Jakarta - Central Megastore,SKU-FRE-003,1,34000,QRIS / E-Wallet
+TX-JAK-W03-00602,2024-10-20 11:20:14,Jakarta - Central Megastore,SKU-DAI-005,2,41000,Debit Card
+TX-JAK-W03-00603,2024-10-21 15:06:39,Jakarta - Central Megastore,SKU-HOM-001,2,26500,QRIS / E-Wallet
+TX-JAK-W03-00604,2024-10-18 19:24:38,Jakarta - Central Megastore,SKU-BEV-001,1,49000,Credit Card
+TX-JAK-W03-00605,2024-10-19 20:43:10,Jakarta - Central Megastore,SKU-FRE-002,2,23275,Credit Card
+TX-JAK-W03-00606,2024-10-20 19:24:49,Jakarta - Central Megastore,SKU-STA-001,1,86000,Credit Card
+TX-JAK-W03-00607,2024-10-19 16:12:05,Jakarta - Central Megastore,SKU-HOM-001,1,26500,QRIS / E-Wallet
+TX-JAK-W03-00608,2024-10-17 18:13:34,Jakarta - Central Megastore,SKU-HOM-004,1,25500,QRIS / E-Wallet
+TX-JAK-W03-00609,2024-10-17 16:12:46,Jakarta - Central Megastore,SKU-STA-005,1,13500,QRIS / E-Wallet
+TX-JAK-W03-00610,2024-10-20 17:51:50,Jakarta - Central Megastore,SKU-HOM-001,3,26500,Credit Card
+TX-JAK-W03-00611,2024-10-20 13:43:36,Jakarta - Central Megastore,SKU-STA-001,8,86000,Credit Card
+TX-JAK-W03-00612,2024-10-16 17:42:12,Jakarta - Central Megastore,SKU-DAI-004,2,46500,Credit Card
+TX-JAK-W03-00613,2024-10-20 19:49:31,Jakarta - Central Megastore,SKU-STA-001,1,86000,Debit Card
+TX-JAK-W03-00614,2024-10-18 19:14:42,Jakarta - Central Megastore,SKU-DAI-005,2,41000,QRIS / E-Wallet
+TX-JAK-W03-00615,2024-10-18 10:43:07,Jakarta - Central Megastore,SKU-STA-005,4,13500,QRIS / E-Wallet
+TX-JAK-W03-00616,2024-10-15 19:12:05,Jakarta - Central Megastore,SKU-STA-003,2,17500,QRIS / E-Wallet
+TX-JAK-W03-00617,2024-10-15 16:37:06,Jakarta - Central Megastore,SKU-FRE-003,1,34000,QRIS / E-Wallet
+TX-JAK-W03-00618,2024-10-18 20:04:39,Jakarta - Central Megastore,SKU-DAI-004,1,46500,Credit Card
+TX-JAK-W03-00619,2024-10-18 19:05:46,Jakarta - Central Megastore,SKU-FRE-004,1,18500,QRIS / E-Wallet
+TX-JAK-W03-00620,2024-10-15 18:00:11,Jakarta - Central Megastore,SKU-HOM-002,1,41000,Credit Card
+TX-JAK-W03-00621,2024-10-20 13:23:26,Jakarta - Central Megastore,SKU-BEV-003,3,13000,Debit Card
+TX-JAK-W03-00622,2024-10-18 14:29:56,Jakarta - Central Megastore,SKU-BEV-003,1,13000,Credit Card
+TX-JAK-W03-00623,2024-10-18 21:05:48,Jakarta - Central Megastore,SKU-FRE-003,1,34000,Credit Card
+TX-JAK-W03-00624,2024-10-19 09:48:51,Jakarta - Central Megastore,SKU-FRE-002,2,24500,QRIS / E-Wallet
+TX-JAK-W03-00625,2024-10-21 13:55:27,Jakarta - Central Megastore,SKU-FRE-003,3,34000,QRIS / E-Wallet
+TX-JAK-W03-00626,2024-10-18 18:55:26,Jakarta - Central Megastore,SKU-HOM-005,3,16500,Cash
+TX-JAK-W03-00627,2024-10-17 12:53:57,Jakarta - Central Megastore,SKU-HOM-003,1,18500,Credit Card
+TX-JAK-W03-00628,2024-10-17 12:56:55,Jakarta - Central Megastore,SKU-DAI-003,1,45000,QRIS / E-Wallet
+TX-JAK-W03-00629,2024-10-18 18:04:40,Jakarta - Central Megastore,SKU-HOM-002,4,41000,Credit Card
+TX-JAK-W03-00630,2024-10-15 20:51:41,Jakarta - Central Megastore,SKU-DAI-003,1,45000,QRIS / E-Wallet
+TX-JAK-W03-00631,2024-10-15 19:03:27,Jakarta - Central Megastore,SKU-STA-006,1,24500,QRIS / E-Wallet
+TX-JAK-W03-00632,2024-10-18 19:29:03,Jakarta - Central Megastore,SKU-HOM-002,1,41000,QRIS / E-Wallet
+TX-JAK-W03-00633,2024-10-18 18:36:40,Jakarta - Central Megastore,SKU-DAI-001,3,21500,Credit Card
+TX-JAK-W03-00634,2024-10-20 12:38:36,Jakarta - Central Megastore,SKU-STA-006,8,24500,QRIS / E-Wallet
+TX-JAK-W03-00635,2024-10-19 15:03:35,Jakarta - Central Megastore,SKU-FRE-003,1,34000,Debit Card
+TX-JAK-W03-00636,2024-10-21 11:38:55,Jakarta - Central Megastore,SKU-DAI-004,5,46500,Credit Card
+TX-JAK-W03-00637,2024-10-21 16:33:19,Jakarta - Central Megastore,SKU-DAI-005,2,41000,Credit Card
+TX-JAK-W03-00638,2024-10-19 20:09:16,Jakarta - Central Megastore,SKU-STA-003,3,17500,Credit Card
+TX-JAK-W03-00639,2024-10-19 18:34:43,Jakarta - Central Megastore,SKU-HOM-002,1,41000,Cash
+TX-JAK-W03-00640,2024-10-19 12:44:14,Jakarta - Central Megastore,SKU-DAI-005,1,41000,QRIS / E-Wallet
+TX-JAK-W03-00641,2024-10-20 16:57:20,Jakarta - Central Megastore,SKU-FRE-003,1,34000,Credit Card
+TX-JAK-W03-00642,2024-10-17 08:51:12,Jakarta - Central Megastore,SKU-HOM-003,3,18500,QRIS / E-Wallet
+TX-JAK-W03-00643,2024-10-18 19:46:42,Jakarta - Central Megastore,SKU-FRE-003,1,34000,QRIS / E-Wallet
+TX-JAK-W03-00644,2024-10-21 18:04:17,Jakarta - Central Megastore,SKU-FRE-003,1,34000,Credit Card
+TX-JAK-W03-00645,2024-10-17 18:25:19,Jakarta - Central Megastore,SKU-HOM-003,5,18500,Debit Card
+TX-JAK-W03-00646,2024-10-21 19:41:15,Jakarta - Central Megastore,SKU-STA-005,1,13500,QRIS / E-Wallet
+TX-JAK-W03-00647,2024-10-19 13:40:10,Jakarta - Central Megastore,SKU-HOM-001,2,26500,Credit Card
+TX-JAK-W03-00648,2024-10-17 20:26:40,Jakarta - Central Megastore,SKU-BEV-002,1,9450,QRIS / E-Wallet
+TX-JAK-W03-00649,2024-10-16 11:41:53,Jakarta - Central Megastore,SKU-DAI-002,2,25000,Credit Card
+TX-JAK-W03-00650,2024-10-15 18:24:51,Jakarta - Central Megastore,SKU-STA-005,2,13500,QRIS / E-Wallet
+TX-JAK-W03-00651,2024-10-18 17:19:27,Jakarta - Central Megastore,SKU-FRE-005,2,21000,QRIS / E-Wallet
+TX-JAK-W03-00652,2024-10-21 14:51:34,Jakarta - Central Megastore,SKU-FRE-005,1,21000,Credit Card
+TX-JAK-W03-00653,2024-10-19 13:09:31,Jakarta - Central Megastore,SKU-DAI-004,2,46500,Cash
+TX-JAK-W03-00654,2024-10-20 17:04:39,Jakarta - Central Megastore,SKU-STA-006,8,24500,Credit Card
+TX-JAK-W03-00655,2024-10-19 17:01:39,Jakarta - Central Megastore,SKU-STA-004,2,4500,Cash
+TX-JAK-W03-00656,2024-10-15 18:52:59,Jakarta - Central Megastore,SKU-STA-002,2,36500,Debit Card
+TX-JAK-W03-00657,2024-10-17 19:27:57,Jakarta - Central Megastore,SKU-DAI-004,2,46500,QRIS / E-Wallet
+TX-JAK-W03-00658,2024-10-15 16:29:43,Jakarta - Central Megastore,SKU-HOM-003,1,18500,QRIS / E-Wallet
+TX-JAK-W03-00659,2024-10-15 15:55:30,Jakarta - Central Megastore,SKU-HOM-005,1,15675,QRIS / E-Wallet
+TX-JAK-W03-00660,2024-10-19 18:22:35,Jakarta - Central Megastore,SKU-FRE-006,1,29250,QRIS / E-Wallet
+TX-JAK-W03-00661,2024-10-19 18:31:45,Jakarta - Central Megastore,SKU-DAI-003,2,40500,QRIS / E-Wallet
+TX-JAK-W03-00662,2024-10-18 12:00:02,Jakarta - Central Megastore,SKU-DAI-001,1,21500,QRIS / E-Wallet
+TX-JAK-W03-00663,2024-10-20 19:55:26,Jakarta - Central Megastore,SKU-HOM-001,1,26500,Credit Card
+TX-JAK-W03-00664,2024-10-18 12:09:43,Jakarta - Central Megastore,SKU-BEV-004,1,9500,Debit Card
+TX-JAK-W03-00665,2024-10-18 13:06:39,Jakarta - Central Megastore,SKU-STA-002,1,34675,QRIS / E-Wallet
+TX-JAK-W03-00666,2024-10-19 20:11:23,Jakarta - Central Megastore,SKU-FRE-002,1,24500,QRIS / E-Wallet
+TX-JAK-W03-00667,2024-10-16 19:51:25,Jakarta - Central Megastore,SKU-BEV-004,1,9500,Credit Card
+TX-JAK-W03-00668,2024-10-16 21:28:58,Jakarta - Central Megastore,SKU-STA-001,3,86000,Credit Card
+TX-JAK-W03-00669,2024-10-19 14:19:54,Jakarta - Central Megastore,SKU-DAI-001,2,21500,QRIS / E-Wallet
+TX-JAK-W03-00670,2024-10-19 18:23:47,Jakarta - Central Megastore,SKU-HOM-003,1,18500,QRIS / E-Wallet
+TX-JAK-W03-00671,2024-10-19 19:05:15,Jakarta - Central Megastore,SKU-DAI-004,2,46500,QRIS / E-Wallet
+TX-JAK-W03-00672,2024-10-20 19:30:25,Jakarta - Central Megastore,SKU-DAI-001,2,21500,Credit Card
+TX-JAK-W03-00673,2024-10-17 19:06:13,Jakarta - Central Megastore,SKU-FRE-006,2,32500,QRIS / E-Wallet
+TX-JAK-W03-00674,2024-10-17 19:15:10,Jakarta - Central Megastore,SKU-BEV-004,4,9500,QRIS / E-Wallet
+TX-JAK-W03-00675,2024-10-19 18:39:31,Jakarta - Central Megastore,SKU-FRE-006,1,32500,Debit Card
+TX-JAK-W03-00676,2024-10-21 14:43:45,Jakarta - Central Megastore,SKU-FRE-003,1,34000,QRIS / E-Wallet
+TX-JAK-W03-00677,2024-10-16 11:13:36,Jakarta - Central Megastore,SKU-DAI-001,1,21500,Credit Card
+TX-JAK-W03-00678,2024-10-18 14:27:10,Jakarta - Central Megastore,SKU-FRE-004,2,18500,Debit Card
+TX-JAK-W03-00679,2024-10-17 08:26:45,Jakarta - Central Megastore,SKU-STA-006,1,24500,Credit Card
+TX-JAK-W03-00680,2024-10-20 17:57:19,Jakarta - Central Megastore,SKU-STA-006,3,24500,Debit Card
+TX-JAK-W03-00681,2024-10-15 16:43:34,Jakarta - Central Megastore,SKU-FRE-002,1,24500,QRIS / E-Wallet
+TX-JAK-W03-00682,2024-10-17 17:47:11,Jakarta - Central Megastore,SKU-FRE-004,2,18500,Credit Card
+TX-JAK-W03-00683,2024-10-15 18:56:48,Jakarta - Central Megastore,SKU-BEV-001,1,49000,Debit Card
+TX-JAK-W03-00684,2024-10-18 18:24:01,Jakarta - Central Megastore,SKU-DAI-004,2,46500,Credit Card
+TX-JAK-W03-00685,2024-10-21 18:26:09,Jakarta - Central Megastore,SKU-STA-004,3,4750,Credit Card
+TX-JAK-W03-00686,2024-10-18 21:23:54,Jakarta - Central Megastore,SKU-BEV-001,1,49000,QRIS / E-Wallet
+TX-JAK-W03-00687,2024-10-16 18:28:47,Jakarta - Central Megastore,SKU-HOM-002,1,41000,Debit Card
+TX-JAK-W03-00688,2024-10-21 11:57:55,Jakarta - Central Megastore,SKU-HOM-005,1,15675,Credit Card
+TX-JAK-W03-00689,2024-10-17 18:54:44,Jakarta - Central Megastore,SKU-STA-001,2,86000,QRIS / E-Wallet
+TX-JAK-W03-00690,2024-10-20 16:15:28,Jakarta - Central Megastore,SKU-DAI-002,8,25000,Credit Card
+TX-JAK-W03-00691,2024-10-19 09:51:44,Jakarta - Central Megastore,SKU-DAI-002,8,25000,Credit Card
+TX-JAK-W03-00692,2024-10-19 20:35:47,Jakarta - Central Megastore,SKU-FRE-001,8,42000,Credit Card
+TX-JAK-W03-00693,2024-10-20 19:14:42,Jakarta - Central Megastore,SKU-HOM-003,3,18500,Debit Card
+TX-JAK-W03-00694,2024-10-18 18:23:54,Jakarta - Central Megastore,SKU-HOM-004,1,25500,Credit Card
+TX-JAK-W03-00695,2024-10-18 13:18:21,Jakarta - Central Megastore,SKU-FRE-003,1,34000,Debit Card
+TX-JAK-W03-00696,2024-10-16 20:09:00,Jakarta - Central Megastore,SKU-BEV-002,2,10500,QRIS / E-Wallet
+TX-JAK-W03-00697,2024-10-17 18:53:16,Jakarta - Central Megastore,SKU-HOM-001,2,26500,QRIS / E-Wallet
+TX-JAK-W03-00698,2024-10-19 18:24:07,Jakarta - Central Megastore,SKU-HOM-005,1,16500,QRIS / E-Wallet
+TX-JAK-W03-00699,2024-10-20 19:24:02,Jakarta - Central Megastore,SKU-HOM-002,4,41000,Credit Card
+TX-JAK-W03-00700,2024-10-20 12:38:16,Jakarta - Central Megastore,SKU-HOM-002,1,41000,QRIS / E-Wallet
+TX-JAK-W03-00701,2024-10-21 17:33:46,Jakarta - Central Megastore,SKU-STA-005,1,13500,QRIS / E-Wallet
+TX-JAK-W03-00702,2024-10-19 17:46:24,Jakarta - Central Megastore,SKU-BEV-001,1,49000,Credit Card
+TX-JAK-W03-00703,2024-10-17 18:50:51,Jakarta - Central Megastore,SKU-BEV-005,1,4000,QRIS / E-Wallet
+TX-JAK-W03-00704,2024-10-16 17:23:24,Jakarta - Central Megastore,SKU-BEV-004,2,9500,Credit Card
+TX-JAK-W03-00705,2024-10-18 20:20:40,Jakarta - Central Megastore,SKU-HOM-002,1,41000,Credit Card
+TX-JAK-W03-00706,2024-10-15 11:20:10,Jakarta - Central Megastore,SKU-DAI-005,2,41000,Credit Card
+TX-JAK-W03-00707,2024-10-21 19:43:35,Jakarta - Central Megastore,SKU-DAI-001,4,21500,Credit Card
+TX-JAK-W03-00708,2024-10-18 18:33:04,Jakarta - Central Megastore,SKU-DAI-004,1,46500,Credit Card
+TX-JAK-W03-00709,2024-10-17 17:11:58,Jakarta - Central Megastore,SKU-STA-001,5,86000,QRIS / E-Wallet
+TX-JAK-W03-00710,2024-10-21 21:32:01,Jakarta - Central Megastore,SKU-FRE-001,2,42000,Credit Card
+TX-JAK-W03-00711,2024-10-19 13:50:49,Jakarta - Central Megastore,SKU-FRE-003,1,34000,Credit Card
+TX-JAK-W03-00712,2024-10-21 11:12:11,Jakarta - Central Megastore,SKU-STA-001,1,86000,Credit Card
+TX-JAK-W03-00713,2024-10-18 19:13:55,Jakarta - Central Megastore,SKU-FRE-006,2,30875,Credit Card
+TX-JAK-W03-00714,2024-10-15 18:04:43,Jakarta - Central Megastore,SKU-HOM-003,4,18500,QRIS / E-Wallet
+TX-JAK-W03-00715,2024-10-19 19:44:15,Jakarta - Central Megastore,SKU-DAI-004,1,46500,Credit Card
+TX-JAK-W03-00716,2024-10-18 14:49:24,Jakarta - Central Megastore,SKU-BEV-005,2,4000,QRIS / E-Wallet
+TX-JAK-W03-00717,2024-10-19 11:48:02,Jakarta - Central Megastore,SKU-FRE-001,1,42000,Credit Card
+TX-JAK-W03-00718,2024-10-17 16:38:05,Jakarta - Central Megastore,SKU-HOM-002,2,41000,QRIS / E-Wallet
+TX-JAK-W03-00719,2024-10-15 12:24:22,Jakarta - Central Megastore,SKU-DAI-004,2,46500,QRIS / E-Wallet
+TX-JAK-W03-00720,2024-10-16 10:43:13,Jakarta - Central Megastore,SKU-HOM-004,1,25500,Credit Card
+TX-JAK-W03-00721,2024-10-18 19:01:19,Jakarta - Central Megastore,SKU-FRE-003,1,34000,QRIS / E-Wallet
+TX-JAK-W03-00722,2024-10-21 14:34:35,Jakarta - Central Megastore,SKU-HOM-005,1,16500,QRIS / E-Wallet
+TX-JAK-W03-00723,2024-10-21 12:26:13,Jakarta - Central Megastore,SKU-BEV-003,1,13000,QRIS / E-Wallet
+TX-JAK-W03-00724,2024-10-16 19:10:56,Jakarta - Central Megastore,SKU-FRE-003,1,34000,Credit Card
+TX-JAK-W03-00725,2024-10-15 17:14:06,Jakarta - Central Megastore,SKU-FRE-004,5,18500,Debit Card
+TX-JAK-W03-00726,2024-10-15 16:42:53,Jakarta - Central Megastore,SKU-DAI-005,1,41000,QRIS / E-Wallet
+TX-JAK-W03-00727,2024-10-21 18:09:12,Jakarta - Central Megastore,SKU-FRE-003,2,34000,QRIS / E-Wallet
+TX-JAK-W03-00728,2024-10-18 20:11:01,Jakarta - Central Megastore,SKU-DAI-004,3,46500,Credit Card
+TX-JAK-W03-00729,2024-10-21 10:38:19,Jakarta - Central Megastore,SKU-FRE-001,1,42000,Credit Card
+TX-JAK-W03-00730,2024-10-18 17:05:55,Jakarta - Central Megastore,SKU-HOM-004,2,25500,QRIS / E-Wallet
+TX-JAK-W03-00731,2024-10-18 16:57:31,Jakarta - Central Megastore,SKU-FRE-005,1,21000,QRIS / E-Wallet
+TX-JAK-W03-00732,2024-10-15 18:36:35,Jakarta - Central Megastore,SKU-HOM-002,1,41000,Debit Card
+TX-JAK-W03-00733,2024-10-20 18:56:22,Jakarta - Central Megastore,SKU-HOM-004,1,24225,QRIS / E-Wallet
+TX-JAK-W03-00734,2024-10-15 20:45:11,Jakarta - Central Megastore,SKU-BEV-001,1,49000,QRIS / E-Wallet
+TX-JAK-W03-00735,2024-10-17 19:36:17,Jakarta - Central Megastore,SKU-FRE-006,1,32500,QRIS / E-Wallet
+TX-JAK-W03-00736,2024-10-17 18:51:46,Jakarta - Central Megastore,SKU-FRE-005,5,21000,QRIS / E-Wallet
+TX-JAK-W03-00737,2024-10-16 09:25:28,Jakarta - Central Megastore,SKU-DAI-004,1,46500,Debit Card
+TX-JAK-W03-00738,2024-10-21 20:50:09,Jakarta - Central Megastore,SKU-STA-005,1,13500,QRIS / E-Wallet
+TX-JAK-W03-00739,2024-10-20 19:21:36,Jakarta - Central Megastore,SKU-BEV-001,2,49000,QRIS / E-Wallet
+TX-JAK-W03-00740,2024-10-16 17:14:50,Jakarta - Central Megastore,SKU-BEV-001,1,49000,Credit Card
+TX-JAK-W03-00741,2024-10-17 16:12:14,Jakarta - Central Megastore,SKU-HOM-004,2,25500,Debit Card
+TX-JAK-W03-00742,2024-10-15 18:01:50,Jakarta - Central Megastore,SKU-BEV-003,2,13000,QRIS / E-Wallet
+TX-JAK-W03-00743,2024-10-18 16:02:05,Jakarta - Central Megastore,SKU-FRE-006,2,32500,QRIS / E-Wallet
+TX-JAK-W03-00744,2024-10-15 13:23:00,Jakarta - Central Megastore,SKU-STA-002,5,36500,QRIS / E-Wallet
+TX-JAK-W03-00745,2024-10-17 18:57:23,Jakarta - Central Megastore,SKU-BEV-003,3,13000,Credit Card
+TX-JAK-W03-00746,2024-10-20 18:18:24,Jakarta - Central Megastore,SKU-HOM-001,3,26500,QRIS / E-Wallet
+TX-JAK-W03-00747,2024-10-15 16:48:41,Jakarta - Central Megastore,SKU-HOM-002,4,41000,QRIS / E-Wallet
+TX-JAK-W03-00748,2024-10-15 11:22:06,Jakarta - Central Megastore,SKU-BEV-003,2,13000,Credit Card
+TX-JAK-W03-00749,2024-10-18 18:53:38,Jakarta - Central Megastore,SKU-HOM-001,1,26500,QRIS / E-Wallet
+TX-JAK-W03-00750,2024-10-18 21:07:58,Jakarta - Central Megastore,SKU-STA-002,8,36500,QRIS / E-Wallet
+TX-JAK-W03-00751,2024-10-21 19:30:40,Jakarta - Central Megastore,SKU-FRE-003,1,34000,QRIS / E-Wallet
+TX-JAK-W03-00752,2024-10-18 18:42:09,Jakarta - Central Megastore,SKU-FRE-002,2,23275,Credit Card
+TX-JAK-W03-00753,2024-10-17 21:46:38,Jakarta - Central Megastore,SKU-DAI-004,2,46500,Credit Card
+TX-JAK-W03-00754,2024-10-20 19:35:53,Jakarta - Central Megastore,SKU-STA-004,3,5000,Cash
+TX-JAK-W03-00755,2024-10-15 11:00:16,Jakarta - Central Megastore,SKU-HOM-002,3,38950,Cash
+TX-JAK-W03-00756,2024-10-15 19:53:14,Jakarta - Central Megastore,SKU-DAI-001,1,21500,QRIS / E-Wallet
+TX-JAK-W03-00757,2024-10-18 15:18:05,Jakarta - Central Megastore,SKU-FRE-005,1,21000,Credit Card
+TX-JAK-W03-00758,2024-10-20 19:30:07,Jakarta - Central Megastore,SKU-FRE-001,2,42000,QRIS / E-Wallet
+TX-JAK-W03-00759,2024-10-17 14:04:55,Jakarta - Central Megastore,SKU-FRE-001,1,42000,QRIS / E-Wallet
+TX-JAK-W03-00760,2024-10-19 20:03:09,Jakarta - Central Megastore,SKU-BEV-003,2,13000,Cash
+TX-JAK-W03-00761,2024-10-20 17:19:30,Jakarta - Central Megastore,SKU-DAI-003,1,45000,Debit Card
+TX-JAK-W03-00762,2024-10-17 11:28:44,Jakarta - Central Megastore,SKU-HOM-002,1,41000,QRIS / E-Wallet
+TX-JAK-W03-00763,2024-10-15 09:50:39,Jakarta - Central Megastore,SKU-BEV-001,1,49000,QRIS / E-Wallet
+TX-JAK-W03-00764,2024-10-17 10:33:07,Jakarta - Central Megastore,SKU-BEV-002,1,10500,QRIS / E-Wallet
+TX-JAK-W03-00765,2024-10-15 11:12:26,Jakarta - Central Megastore,SKU-STA-006,1,24500,Credit Card
+TX-JAK-W03-00766,2024-10-21 16:10:11,Jakarta - Central Megastore,SKU-DAI-003,1,45000,Debit Card
+TX-JAK-W03-00767,2024-10-16 18:05:12,Jakarta - Central Megastore,SKU-HOM-004,1,25500,QRIS / E-Wallet
+TX-JAK-W03-00768,2024-10-16 17:58:36,Jakarta - Central Megastore,SKU-BEV-001,1,46550,Credit Card
+TX-JAK-W03-00769,2024-10-17 18:06:24,Jakarta - Central Megastore,SKU-DAI-003,1,40500,Credit Card
+TX-JAK-W03-00770,2024-10-17 18:17:35,Jakarta - Central Megastore,SKU-DAI-003,1,45000,QRIS / E-Wallet
+TX-JAK-W03-00771,2024-10-16 12:54:39,Jakarta - Central Megastore,SKU-DAI-005,2,41000,Debit Card
+TX-JAK-W03-00772,2024-10-15 18:48:56,Jakarta - Central Megastore,SKU-FRE-005,5,21000,Credit Card
+TX-JAK-W03-00773,2024-10-20 18:22:27,Jakarta - Central Megastore,SKU-STA-005,5,13500,QRIS / E-Wallet
+TX-JAK-W03-00774,2024-10-21 20:18:24,Jakarta - Central Megastore,SKU-HOM-002,1,41000,Debit Card
+TX-JAK-W03-00775,2024-10-18 15:29:35,Jakarta - Central Megastore,SKU-FRE-002,3,24500,QRIS / E-Wallet
+TX-JAK-W03-00776,2024-10-15 17:58:22,Jakarta - Central Megastore,SKU-STA-003,1,17500,Credit Card
+TX-JAK-W03-00777,2024-10-17 13:53:36,Jakarta - Central Megastore,SKU-HOM-005,2,16500,Credit Card
+TX-JAK-W03-00778,2024-10-15 19:37:56,Jakarta - Central Megastore,SKU-STA-003,1,17500,QRIS / E-Wallet
+TX-JAK-W03-00779,2024-10-19 14:21:48,Jakarta - Central Megastore,SKU-FRE-002,3,24500,Credit Card
+TX-JAK-W03-00780,2024-10-21 11:43:21,Jakarta - Central Megastore,SKU-STA-005,1,13500,Debit Card
+TX-JAK-W03-00781,2024-10-20 19:34:48,Jakarta - Central Megastore,SKU-HOM-004,1,25500,QRIS / E-Wallet
+TX-JAK-W03-00782,2024-10-21 20:55:53,Jakarta - Central Megastore,SKU-STA-001,2,86000,QRIS / E-Wallet
+TX-JAK-W03-00783,2024-10-17 12:54:13,Jakarta - Central Megastore,SKU-BEV-003,3,13000,Debit Card
+TX-JAK-W03-00784,2024-10-21 19:12:00,Jakarta - Central Megastore,SKU-FRE-003,8,34000,Debit Card
+TX-JAK-W03-00785,2024-10-20 18:14:51,Jakarta - Central Megastore,SKU-STA-006,1,24500,Credit Card
+TX-JAK-W03-00786,2024-10-15 11:27:40,Jakarta - Central Megastore,SKU-DAI-002,1,25000,Credit Card
+TX-JAK-W03-00787,2024-10-20 18:04:37,Jakarta - Central Megastore,SKU-STA-003,3,17500,QRIS / E-Wallet
+TX-JAK-W03-00788,2024-10-15 19:56:06,Jakarta - Central Megastore,SKU-STA-003,2,17500,QRIS / E-Wallet
+TX-JAK-W03-00789,2024-10-18 13:58:48,Jakarta - Central Megastore,SKU-DAI-001,1,20425,QRIS / E-Wallet
+TX-JAK-W03-00790,2024-10-21 16:07:56,Jakarta - Central Megastore,SKU-BEV-005,1,4000,Credit Card
+TX-JAK-W03-00791,2024-10-18 12:41:19,Jakarta - Central Megastore,SKU-STA-006,1,24500,Debit Card
+TX-JAK-W03-00792,2024-10-17 18:23:26,Jakarta - Central Megastore,SKU-BEV-002,1,10500,Credit Card
+TX-JAK-W03-00793,2024-10-18 17:36:24,Jakarta - Central Megastore,SKU-DAI-005,1,41000,QRIS / E-Wallet
+TX-JAK-W03-00794,2024-10-18 12:16:14,Jakarta - Central Megastore,SKU-FRE-003,1,34000,Credit Card
+TX-JAK-W03-00795,2024-10-20 17:36:42,Jakarta - Central Megastore,SKU-BEV-001,8,49000,QRIS / E-Wallet
+TX-JAK-W03-00796,2024-10-17 18:06:59,Jakarta - Central Megastore,SKU-STA-004,5,5000,QRIS / E-Wallet
+TX-JAK-W03-00797,2024-10-16 09:28:25,Jakarta - Central Megastore,SKU-BEV-002,2,10500,QRIS / E-Wallet
+TX-JAK-W03-00798,2024-10-19 18:28:24,Jakarta - Central Megastore,SKU-BEV-004,3,9500,Credit Card
+TX-JAK-W03-00799,2024-10-20 16:59:22,Jakarta - Central Megastore,SKU-STA-001,3,86000,Credit Card
+TX-JAK-W03-00800,2024-10-18 19:10:43,Jakarta - Central Megastore,SKU-BEV-004,1,9500,QRIS / E-Wallet
+TX-JAK-W03-00801,2024-10-16 16:46:42,Jakarta - Central Megastore,SKU-HOM-005,1,16500,QRIS / E-Wallet
+TX-JAK-W03-00802,2024-10-16 21:33:16,Jakarta - Central Megastore,SKU-STA-002,1,36500,QRIS / E-Wallet
+TX-JAK-W03-00803,2024-10-20 16:07:51,Jakarta - Central Megastore,SKU-BEV-003,1,13000,QRIS / E-Wallet
+TX-JAK-W03-00804,2024-10-15 11:18:29,Jakarta - Central Megastore,SKU-DAI-004,1,46500,QRIS / E-Wallet
+TX-JAK-W03-00805,2024-10-16 13:34:30,Jakarta - Central Megastore,SKU-DAI-001,4,21500,Credit Card
+TX-JAK-W03-00806,2024-10-17 11:52:20,Jakarta - Central Megastore,SKU-STA-002,5,36500,QRIS / E-Wallet
+TX-JAK-W03-00807,2024-10-17 16:59:12,Jakarta - Central Megastore,SKU-STA-006,1,24500,QRIS / E-Wallet
+TX-JAK-W03-00808,2024-10-19 14:11:25,Jakarta - Central Megastore,SKU-HOM-001,1,26500,Credit Card
+TX-JAK-W03-00809,2024-10-15 17:41:33,Jakarta - Central Megastore,SKU-BEV-005,4,4000,Credit Card
+TX-JAK-W03-00810,2024-10-15 11:35:42,Jakarta - Central Megastore,SKU-FRE-005,1,21000,Cash
+TX-JAK-W03-00811,2024-10-15 15:57:27,Jakarta - Central Megastore,SKU-FRE-005,1,21000,QRIS / E-Wallet
+TX-JAK-W03-00812,2024-10-20 19:16:57,Jakarta - Central Megastore,SKU-FRE-003,1,34000,QRIS / E-Wallet
+TX-JAK-W03-00813,2024-10-20 11:18:25,Jakarta - Central Megastore,SKU-STA-004,3,5000,Credit Card
+TX-JAK-W03-00814,2024-10-16 16:29:13,Jakarta - Central Megastore,SKU-FRE-003,1,34000,Debit Card
+TX-JAK-W03-00815,2024-10-21 17:13:48,Jakarta - Central Megastore,SKU-DAI-002,3,25000,QRIS / E-Wallet
+TX-JAK-W03-00816,2024-10-19 12:05:33,Jakarta - Central Megastore,SKU-HOM-001,1,26500,QRIS / E-Wallet
+TX-JAK-W03-00817,2024-10-16 17:12:33,Jakarta - Central Megastore,SKU-BEV-003,2,13000,QRIS / E-Wallet
+TX-JAK-W03-00818,2024-10-20 12:49:57,Jakarta - Central Megastore,SKU-STA-003,2,17500,QRIS / E-Wallet
+TX-JAK-W03-00819,2024-10-19 11:05:25,Jakarta - Central Megastore,SKU-FRE-006,1,32500,Credit Card
+TX-JAK-W03-00820,2024-10-20 16:35:44,Jakarta - Central Megastore,SKU-FRE-004,8,18500,QRIS / E-Wallet
+TX-JAK-W03-00821,2024-10-16 20:30:41,Jakarta - Central Megastore,SKU-BEV-004,1,9500,Credit Card
+TX-JAK-W03-00822,2024-10-21 18:35:06,Jakarta - Central Megastore,SKU-DAI-001,2,21500,Debit Card
+TX-JAK-W03-00823,2024-10-20 17:23:44,Jakarta - Central Megastore,SKU-DAI-005,2,41000,Debit Card
+TX-JAK-W03-00824,2024-10-15 12:31:04,Jakarta - Central Megastore,SKU-STA-004,1,5000,QRIS / E-Wallet
+TX-JAK-W03-00825,2024-10-17 10:46:30,Jakarta - Central Megastore,SKU-BEV-002,3,10500,QRIS / E-Wallet
+TX-JAK-W03-00826,2024-10-19 16:38:00,Jakarta - Central Megastore,SKU-STA-006,1,24500,Credit Card
+TX-JAK-W03-00827,2024-10-17 17:04:00,Jakarta - Central Megastore,SKU-STA-002,1,36500,Credit Card
+TX-JAK-W03-00828,2024-10-18 16:04:11,Jakarta - Central Megastore,SKU-FRE-006,2,32500,QRIS / E-Wallet
+TX-JAK-W03-00829,2024-10-20 12:41:34,Jakarta - Central Megastore,SKU-DAI-001,1,21500,QRIS / E-Wallet
+TX-JAK-W03-00830,2024-10-21 21:49:35,Jakarta - Central Megastore,SKU-DAI-001,4,20425,Credit Card
+TX-JAK-W03-00831,2024-10-21 16:33:06,Jakarta - Central Megastore,SKU-HOM-004,1,25500,QRIS / E-Wallet
+TX-JAK-W03-00832,2024-10-17 13:49:26,Jakarta - Central Megastore,SKU-BEV-005,2,4000,QRIS / E-Wallet
+TX-JAK-W03-00833,2024-10-21 12:28:10,Jakarta - Central Megastore,SKU-HOM-005,2,16500,QRIS / E-Wallet
+TX-JAK-W03-00834,2024-10-21 18:21:27,Jakarta - Central Megastore,SKU-STA-006,3,24500,Credit Card
+TX-JAK-W03-00835,2024-10-21 12:03:52,Jakarta - Central Megastore,SKU-DAI-004,2,46500,QRIS / E-Wallet
+TX-JAK-W03-00836,2024-10-20 17:24:31,Jakarta - Central Megastore,SKU-FRE-004,1,18500,Credit Card
+TX-JAK-W03-00837,2024-10-15 19:35:56,Jakarta - Central Megastore,SKU-STA-003,8,17500,QRIS / E-Wallet
+TX-JAK-W03-00838,2024-10-21 12:35:12,Jakarta - Central Megastore,SKU-STA-005,3,13500,Credit Card
+TX-JAK-W03-00839,2024-10-17 16:25:11,Jakarta - Central Megastore,SKU-FRE-005,1,21000,Credit Card
+TX-JAK-W03-00840,2024-10-19 15:04:30,Jakarta - Central Megastore,SKU-HOM-002,4,41000,QRIS / E-Wallet
+TX-JAK-W03-00841,2024-10-18 16:26:01,Jakarta - Central Megastore,SKU-STA-005,2,12150,QRIS / E-Wallet
+TX-JAK-W03-00842,2024-10-20 18:40:04,Jakarta - Central Megastore,SKU-BEV-001,2,49000,Credit Card
+TX-JAK-W03-00843,2024-10-19 09:23:49,Jakarta - Central Megastore,SKU-STA-001,1,86000,QRIS / E-Wallet
+TX-JAK-W03-00844,2024-10-19 13:14:56,Jakarta - Central Megastore,SKU-BEV-005,1,3800,QRIS / E-Wallet
+TX-JAK-W03-00845,2024-10-16 16:53:53,Jakarta - Central Megastore,SKU-BEV-001,1,49000,Debit Card
+TX-JAK-W03-00846,2024-10-19 13:14:21,Jakarta - Central Megastore,SKU-DAI-001,1,21500,Credit Card
+TX-JAK-W03-00847,2024-10-19 14:08:44,Jakarta - Central Megastore,SKU-FRE-003,2,32300,Credit Card
+TX-JAK-W03-00848,2024-10-18 10:43:59,Jakarta - Central Megastore,SKU-STA-002,3,34675,QRIS / E-Wallet
+TX-JAK-W03-00849,2024-10-17 13:56:36,Jakarta - Central Megastore,SKU-STA-004,4,5000,Credit Card
+TX-JAK-W03-00850,2024-10-18 09:08:17,Jakarta - Central Megastore,SKU-STA-004,1,5000,QRIS / E-Wallet
+TX-JAK-W03-00851,2024-10-21 15:40:03,Jakarta - Central Megastore,SKU-HOM-003,1,16650,Debit Card
+TX-JAK-W03-00852,2024-10-16 17:50:37,Jakarta - Central Megastore,SKU-DAI-004,2,44175,Debit Card
+TX-JAK-W03-00853,2024-10-21 11:00:14,Jakarta - Central Megastore,SKU-DAI-002,1,25000,Credit Card
+TX-JAK-W03-00854,2024-10-19 13:14:53,Jakarta - Central Megastore,SKU-DAI-002,3,22500,Credit Card
+TX-JAK-W03-00855,2024-10-15 13:31:16,Jakarta - Central Megastore,SKU-HOM-001,1,26500,Credit Card
+TX-JAK-W03-00856,2024-10-21 17:00:32,Jakarta - Central Megastore,SKU-DAI-004,2,46500,Debit Card
+TX-JAK-W03-00857,2024-10-15 17:49:54,Jakarta - Central Megastore,SKU-FRE-002,1,24500,Credit Card
+TX-JAK-W03-00858,2024-10-15 19:54:46,Jakarta - Central Megastore,SKU-DAI-001,2,21500,Credit Card
+TX-JAK-W03-00859,2024-10-20 10:08:39,Jakarta - Central Megastore,SKU-FRE-001,1,42000,Credit Card
+TX-JAK-W03-00860,2024-10-17 17:11:22,Jakarta - Central Megastore,SKU-HOM-004,4,25500,Debit Card
+TX-JAK-W03-00861,2024-10-17 16:23:20,Jakarta - Central Megastore,SKU-FRE-005,1,21000,QRIS / E-Wallet
+TX-JAK-W03-00862,2024-10-16 17:00:43,Jakarta - Central Megastore,SKU-DAI-003,4,45000,Credit Card
+TX-JAK-W03-00863,2024-10-15 19:25:03,Jakarta - Central Megastore,SKU-STA-004,4,5000,QRIS / E-Wallet
+TX-JAK-W03-00864,2024-10-16 17:40:48,Jakarta - Central Megastore,SKU-HOM-005,5,16500,QRIS / E-Wallet
+TX-JAK-W03-00865,2024-10-18 08:01:47,Jakarta - Central Megastore,SKU-DAI-001,1,21500,QRIS / E-Wallet
+TX-JAK-W03-00866,2024-10-21 18:04:42,Jakarta - Central Megastore,SKU-STA-006,1,22050,QRIS / E-Wallet
+TX-JAK-W03-00867,2024-10-18 09:44:10,Jakarta - Central Megastore,SKU-HOM-004,1,25500,QRIS / E-Wallet
+TX-JAK-W03-00868,2024-10-18 18:05:32,Jakarta - Central Megastore,SKU-FRE-002,1,24500,Credit Card
+TX-JAK-W03-00869,2024-10-21 15:39:28,Jakarta - Central Megastore,SKU-HOM-005,1,16500,Credit Card
+TX-JAK-W03-00870,2024-10-17 15:01:24,Jakarta - Central Megastore,SKU-BEV-001,2,49000,Cash
+TX-JAK-W03-00871,2024-10-18 09:12:15,Jakarta - Central Megastore,SKU-FRE-001,4,42000,Debit Card
+TX-JAK-W03-00872,2024-10-17 17:37:27,Jakarta - Central Megastore,SKU-DAI-002,2,25000,QRIS / E-Wallet
+TX-JAK-W03-00873,2024-10-20 19:59:46,Jakarta - Central Megastore,SKU-FRE-003,3,34000,Credit Card
+TX-JAK-W03-00874,2024-10-17 17:02:18,Jakarta - Central Megastore,SKU-STA-006,1,24500,QRIS / E-Wallet
+TX-JAK-W03-00875,2024-10-16 20:33:28,Jakarta - Central Megastore,SKU-FRE-001,1,42000,Debit Card
+TX-JAK-W03-00876,2024-10-18 11:36:56,Jakarta - Central Megastore,SKU-STA-001,1,86000,QRIS / E-Wallet
+TX-JAK-W03-00877,2024-10-16 12:47:57,Jakarta - Central Megastore,SKU-STA-003,2,17500,Credit Card
+TX-JAK-W03-00878,2024-10-20 13:13:04,Jakarta - Central Megastore,SKU-STA-006,2,24500,QRIS / E-Wallet
+TX-JAK-W03-00879,2024-10-21 18:21:53,Jakarta - Central Megastore,SKU-BEV-004,1,9500,QRIS / E-Wallet
+TX-JAK-W03-00880,2024-10-15 16:21:25,Jakarta - Central Megastore,SKU-FRE-001,1,42000,Credit Card
+TX-JAK-W03-00881,2024-10-18 11:15:03,Jakarta - Central Megastore,SKU-HOM-002,1,41000,QRIS / E-Wallet
+TX-JAK-W03-00882,2024-10-18 19:12:28,Jakarta - Central Megastore,SKU-BEV-001,2,49000,QRIS / E-Wallet
+TX-JAK-W03-00883,2024-10-21 10:06:15,Jakarta - Central Megastore,SKU-FRE-004,1,18500,Cash
+TX-JAK-W03-00884,2024-10-18 17:51:37,Jakarta - Central Megastore,SKU-STA-006,2,24500,Credit Card
+TX-JAK-W03-00885,2024-10-20 20:17:55,Jakarta - Central Megastore,SKU-DAI-001,2,21500,Credit Card
+TX-JAK-W03-00886,2024-10-19 15:20:21,Jakarta - Central Megastore,SKU-HOM-002,3,41000,QRIS / E-Wallet
+TX-JAK-W03-00887,2024-10-16 09:38:19,Jakarta - Central Megastore,SKU-STA-002,1,36500,Debit Card
+TX-JAK-W03-00888,2024-10-19 18:56:44,Jakarta - Central Megastore,SKU-BEV-003,1,13000,Credit Card
+TX-JAK-W03-00889,2024-10-20 17:24:53,Jakarta - Central Megastore,SKU-STA-003,2,17500,QRIS / E-Wallet
+TX-JAK-W03-00890,2024-10-15 12:24:24,Jakarta - Central Megastore,SKU-STA-002,1,36500,Credit Card
+TX-JAK-W03-00891,2024-10-21 16:37:25,Jakarta - Central Megastore,SKU-STA-006,2,24500,Credit Card
+TX-JAK-W03-00892,2024-10-19 15:36:58,Jakarta - Central Megastore,SKU-DAI-003,1,42750,QRIS / E-Wallet
+TX-JAK-W03-00893,2024-10-20 12:37:02,Jakarta - Central Megastore,SKU-HOM-002,2,41000,QRIS / E-Wallet
+TX-JAK-W03-00894,2024-10-15 18:50:18,Jakarta - Central Megastore,SKU-FRE-001,1,42000,Credit Card
+TX-JAK-W03-00895,2024-10-18 11:19:17,Jakarta - Central Megastore,SKU-FRE-005,1,21000,Credit Card
+TX-JAK-W03-00896,2024-10-15 10:21:16,Jakarta - Central Megastore,SKU-FRE-006,1,32500,Credit Card
+TX-JAK-W03-00897,2024-10-17 19:29:20,Jakarta - Central Megastore,SKU-BEV-003,8,13000,QRIS / E-Wallet
+TX-JAK-W03-00898,2024-10-15 20:24:51,Jakarta - Central Megastore,SKU-STA-005,1,13500,QRIS / E-Wallet
+TX-JAK-W03-00899,2024-10-19 20:01:14,Jakarta - Central Megastore,SKU-DAI-002,1,25000,Credit Card
+TX-JAK-W03-00900,2024-10-20 11:57:01,Jakarta - Central Megastore,SKU-BEV-004,2,9500,Credit Card
+TX-JAK-W03-00901,2024-10-18 16:57:46,Jakarta - Central Megastore,SKU-FRE-001,1,42000,QRIS / E-Wallet
+TX-JAK-W03-00902,2024-10-20 18:13:53,Jakarta - Central Megastore,SKU-STA-004,3,5000,Cash
+TX-JAK-W03-00903,2024-10-18 20:28:53,Jakarta - Central Megastore,SKU-DAI-001,2,19350,Cash
+TX-JAK-W03-00904,2024-10-20 18:49:43,Jakarta - Central Megastore,SKU-STA-004,3,5000,QRIS / E-Wallet
+TX-JAK-W03-00905,2024-10-18 18:04:33,Jakarta - Central Megastore,SKU-HOM-002,1,41000,Credit Card
+TX-JAK-W03-00906,2024-10-20 18:33:26,Jakarta - Central Megastore,SKU-FRE-005,1,19950,Credit Card
+TX-JAK-W03-00907,2024-10-21 17:13:50,Jakarta - Central Megastore,SKU-HOM-003,2,18500,Debit Card
+TX-JAK-W03-00908,2024-10-16 18:26:08,Jakarta - Central Megastore,SKU-BEV-003,1,13000,Credit Card
+TX-JAK-W03-00909,2024-10-17 09:16:25,Jakarta - Central Megastore,SKU-DAI-002,1,25000,QRIS / E-Wallet
+TX-JAK-W03-00910,2024-10-18 16:49:20,Jakarta - Central Megastore,SKU-BEV-002,1,10500,Cash
+TX-JAK-W03-00911,2024-10-21 13:16:36,Jakarta - Central Megastore,SKU-HOM-002,2,41000,QRIS / E-Wallet
+TX-JAK-W03-00912,2024-10-20 16:10:03,Jakarta - Central Megastore,SKU-DAI-005,4,41000,Debit Card
+TX-JAK-W03-00913,2024-10-20 12:33:39,Jakarta - Central Megastore,SKU-STA-003,1,17500,Credit Card
+TX-JAK-W03-00914,2024-10-19 08:01:50,Jakarta - Central Megastore,SKU-HOM-001,2,26500,QRIS / E-Wallet
+TX-JAK-W03-00915,2024-10-16 19:20:01,Jakarta - Central Megastore,SKU-STA-005,1,13500,Credit Card
+TX-JAK-W03-00916,2024-10-19 15:02:02,Jakarta - Central Megastore,SKU-BEV-002,4,10500,Debit Card
+TX-JAK-W03-00917,2024-10-16 10:57:20,Jakarta - Central Megastore,SKU-HOM-002,1,41000,Debit Card
+TX-JAK-W03-00918,2024-10-15 20:40:29,Jakarta - Central Megastore,SKU-FRE-006,1,32500,Credit Card
+TX-JAK-W03-00919,2024-10-16 16:33:26,Jakarta - Central Megastore,SKU-STA-003,8,17500,Debit Card
+TX-JAK-W03-00920,2024-10-18 16:58:46,Jakarta - Central Megastore,SKU-FRE-006,5,32500,Debit Card
+TX-JAK-W03-00921,2024-10-21 13:15:53,Jakarta - Central Megastore,SKU-HOM-004,1,24225,Credit Card
+TX-JAK-W03-00922,2024-10-16 08:35:17,Jakarta - Central Megastore,SKU-STA-004,1,5000,QRIS / E-Wallet
+TX-JAK-W03-00923,2024-10-18 10:55:52,Jakarta - Central Megastore,SKU-FRE-001,2,39900,Debit Card
+TX-JAK-W03-00924,2024-10-21 19:45:49,Jakarta - Central Megastore,SKU-FRE-004,1,18500,QRIS / E-Wallet
+TX-JAK-W03-00925,2024-10-15 12:34:19,Jakarta - Central Megastore,SKU-STA-003,1,17500,Debit Card
+TX-JAK-W03-00926,2024-10-18 19:42:11,Jakarta - Central Megastore,SKU-HOM-004,2,25500,QRIS / E-Wallet
+TX-JAK-W03-00927,2024-10-17 17:27:23,Jakarta - Central Megastore,SKU-STA-003,2,17500,QRIS / E-Wallet
+TX-JAK-W03-00928,2024-10-20 10:52:42,Jakarta - Central Megastore,SKU-FRE-003,3,34000,Credit Card
+TX-JAK-W03-00929,2024-10-17 18:26:29,Jakarta - Central Megastore,SKU-DAI-001,2,21500,QRIS / E-Wallet
+TX-JAK-W03-00930,2024-10-15 10:38:52,Jakarta - Central Megastore,SKU-BEV-005,3,4000,Credit Card
+TX-JAK-W03-00931,2024-10-19 19:07:57,Jakarta - Central Megastore,SKU-DAI-005,1,41000,QRIS / E-Wallet
+TX-JAK-W03-00932,2024-10-16 14:52:40,Jakarta - Central Megastore,SKU-HOM-004,1,25500,Credit Card
+TX-JAK-W03-00933,2024-10-21 16:53:34,Jakarta - Central Megastore,SKU-BEV-005,2,4000,Credit Card
+TX-JAK-W03-00934,2024-10-15 16:32:05,Jakarta - Central Megastore,SKU-FRE-006,3,32500,Cash
+TX-JAK-W03-00935,2024-10-19 13:45:29,Jakarta - Central Megastore,SKU-BEV-005,3,4000,QRIS / E-Wallet
+TX-JAK-W03-00936,2024-10-21 13:02:29,Jakarta - Central Megastore,SKU-DAI-005,2,41000,Credit Card
+TX-JAK-W03-00937,2024-10-20 14:23:44,Jakarta - Central Megastore,SKU-BEV-001,4,49000,QRIS / E-Wallet
+TX-JAK-W03-00938,2024-10-17 09:22:42,Jakarta - Central Megastore,SKU-FRE-003,5,34000,QRIS / E-Wallet
+TX-JAK-W03-00939,2024-10-17 10:03:25,Jakarta - Central Megastore,SKU-FRE-004,2,18500,Credit Card
+TX-JAK-W03-00940,2024-10-15 11:50:46,Jakarta - Central Megastore,SKU-BEV-005,1,4000,QRIS / E-Wallet
+TX-JAK-W03-00941,2024-10-18 11:15:50,Jakarta - Central Megastore,SKU-DAI-002,1,25000,Credit Card
+TX-JAK-W03-00942,2024-10-18 13:48:38,Jakarta - Central Megastore,SKU-BEV-002,3,10500,Debit Card
+TX-JAK-W03-00943,2024-10-16 17:44:20,Jakarta - Central Megastore,SKU-BEV-002,1,10500,Credit Card
+TX-JAK-W03-00944,2024-10-16 18:46:48,Jakarta - Central Megastore,SKU-FRE-006,1,32500,Debit Card
+TX-JAK-W03-00945,2024-10-15 20:35:31,Jakarta - Central Megastore,SKU-STA-006,1,24500,QRIS / E-Wallet
+TX-JAK-W03-00946,2024-10-16 17:54:02,Jakarta - Central Megastore,SKU-FRE-006,1,32500,Credit Card
+TX-JAK-W03-00947,2024-10-20 12:11:47,Jakarta - Central Megastore,SKU-FRE-003,2,34000,QRIS / E-Wallet
+TX-JAK-W03-00948,2024-10-17 18:49:45,Jakarta - Central Megastore,SKU-DAI-002,1,25000,Debit Card
+TX-JAK-W03-00949,2024-10-18 19:56:32,Jakarta - Central Megastore,SKU-BEV-003,1,13000,QRIS / E-Wallet
+TX-JAK-W03-00950,2024-10-17 18:28:34,Jakarta - Central Megastore,SKU-HOM-005,2,16500,Debit Card
+TX-JAK-W03-00951,2024-10-19 13:37:49,Jakarta - Central Megastore,SKU-BEV-005,1,4000,Credit Card
+TX-JAK-W03-00952,2024-10-17 10:34:32,Jakarta - Central Megastore,SKU-BEV-003,2,13000,Credit Card
+TX-JAK-W03-00953,2024-10-19 20:50:56,Jakarta - Central Megastore,SKU-HOM-002,2,41000,Credit Card
+TX-JAK-W03-00954,2024-10-19 14:11:46,Jakarta - Central Megastore,SKU-STA-002,3,36500,Credit Card
+TX-JAK-W03-00955,2024-10-19 12:43:54,Jakarta - Central Megastore,SKU-BEV-004,1,9500,QRIS / E-Wallet
+TX-JAK-W03-00956,2024-10-17 17:37:54,Jakarta - Central Megastore,SKU-DAI-001,3,21500,QRIS / E-Wallet
+TX-JAK-W03-00957,2024-10-21 17:46:01,Jakarta - Central Megastore,SKU-STA-004,3,5000,QRIS / E-Wallet
+TX-JAK-W03-00958,2024-10-18 12:20:43,Jakarta - Central Megastore,SKU-DAI-004,2,46500,QRIS / E-Wallet
+TX-JAK-W03-00959,2024-10-16 20:28:06,Jakarta - Central Megastore,SKU-DAI-003,5,45000,Credit Card
+TX-JAK-W03-00960,2024-10-17 17:52:21,Jakarta - Central Megastore,SKU-STA-005,1,13500,Debit Card
+TX-JAK-W03-00961,2024-10-20 11:31:21,Jakarta - Central Megastore,SKU-DAI-002,4,25000,QRIS / E-Wallet
+TX-JAK-W03-00962,2024-10-17 15:57:37,Jakarta - Central Megastore,SKU-HOM-001,4,26500,Cash
+TX-JAK-W03-00963,2024-10-16 17:40:25,Jakarta - Central Megastore,SKU-BEV-005,3,3800,QRIS / E-Wallet
+TX-JAK-W03-00964,2024-10-18 12:10:02,Jakarta - Central Megastore,SKU-DAI-001,1,21500,QRIS / E-Wallet
+TX-JAK-W03-00965,2024-10-21 13:43:30,Jakarta - Central Megastore,SKU-FRE-002,1,24500,Credit Card
+TX-JAK-W03-00966,2024-10-19 18:47:43,Jakarta - Central Megastore,SKU-DAI-001,1,21500,QRIS / E-Wallet
+TX-JAK-W03-00967,2024-10-16 18:31:58,Jakarta - Central Megastore,SKU-STA-002,1,36500,Credit Card
+TX-JAK-W03-00968,2024-10-20 15:51:40,Jakarta - Central Megastore,SKU-DAI-002,1,25000,QRIS / E-Wallet
+TX-JAK-W03-00969,2024-10-20 18:25:26,Jakarta - Central Megastore,SKU-BEV-001,2,49000,QRIS / E-Wallet
+TX-JAK-W03-00970,2024-10-15 16:36:14,Jakarta - Central Megastore,SKU-DAI-003,1,45000,QRIS / E-Wallet
+TX-JAK-W03-00971,2024-10-16 21:45:01,Jakarta - Central Megastore,SKU-STA-006,2,24500,Credit Card
+TX-JAK-W03-00972,2024-10-21 18:00:41,Jakarta - Central Megastore,SKU-HOM-003,1,18500,QRIS / E-Wallet
+TX-JAK-W03-00973,2024-10-21 17:11:05,Jakarta - Central Megastore,SKU-FRE-001,1,37800,Debit Card
+TX-JAK-W03-00974,2024-10-15 19:31:18,Jakarta - Central Megastore,SKU-HOM-002,1,41000,Debit Card
+TX-JAK-W03-00975,2024-10-20 18:13:02,Jakarta - Central Megastore,SKU-DAI-003,2,45000,QRIS / E-Wallet
+TX-JAK-W03-00976,2024-10-19 19:15:06,Jakarta - Central Megastore,SKU-STA-001,1,86000,QRIS / E-Wallet
+TX-JAK-W03-00977,2024-10-17 15:47:16,Jakarta - Central Megastore,SKU-STA-002,8,36500,QRIS / E-Wallet
+TX-JAK-W03-00978,2024-10-15 19:03:27,Jakarta - Central Megastore,SKU-BEV-005,1,4000,Credit Card
+TX-JAK-W03-00979,2024-10-18 17:56:39,Jakarta - Central Megastore,SKU-BEV-001,1,49000,Credit Card
+TX-JAK-W03-00980,2024-10-15 10:10:51,Jakarta - Central Megastore,SKU-STA-002,2,36500,QRIS / E-Wallet
